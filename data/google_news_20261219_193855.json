@@ -1,0 +1,530 @@
+{
+  "collector": "google_news",
+  "status": "success",
+  "collected_at_utc": "2026-12-19T19:38:55.304342+00:00",
+  "lookback_days": 1,
+  "max_items_per_topic": 50,
+  "topics": [
+    "Lundin Mining",
+    "copper price",
+    "Chile copper mining"
+  ],
+  "topic_results": [
+    {
+      "topic": "Lundin Mining",
+      "article_count": 2,
+      "status": "success"
+    },
+    {
+      "topic": "copper price",
+      "article_count": 28,
+      "status": "success"
+    },
+    {
+      "topic": "Chile copper mining",
+      "article_count": 27,
+      "status": "success"
+    }
+  ],
+  "article_count": 55,
+  "summary_count": 55,
+  "error_count": 0,
+  "errors": [],
+  "articles": [
+    {
+      "title": "The week in Latin America: Private money takes the wheel - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVDY1YVI2eXlSSnFEZ2pkOTNXNDFkWWhUSXp1Y1ZIXzViU3lvR1pLcDVuX3FnUFRVRC0wUU9mWF9CSHNoSlBJemxBc2I3eGY3REFnSFMxaWlkUjA0UlhJWTJicFJlbkp5cVFYZGFwVUV4MXNPZUVYVzFvMEVPSXhsN1ZKVE5KUkVxeWNBNmZrZjh2dFd3?oc=5",
+      "source": "BNamericas",
+      "published": "Fri, 18 Dec 2026 19:46:10 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEtyVC1FQ1E0azB5UWZXTXV6aWswVHFSR2RlbkN4OEo2R3RYcGxRUnlCLXRXNlhLWmVqbUlwdk1kWkgwMHctclUtb2JBQkpnaXJZSjZVTVlTOGpLM1VFWGhiRGZMRUpPcDVMekJES2hVeldxUkZDeGlOZzNleUhTSGxhdDZaYlFLbFp4YTI5RlV3YnJGel95UThnVjZqdGdZ?oc=5",
+      "source": "Mining.com",
+      "published": "Sat, 19 Dec 2026 00:13:18 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Price December 21 2026 - Robinhood",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
+      "source": "Robinhood",
+      "published": "Sat, 19 Dec 2026 08:46:41 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "LME Copper Day-13 Dec '26 Futures Price History - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBobTlVdzBacEF2ZFRGd1lleEtlZzNYcklEU1I3MUxybllsLUFTRWxhQm9jN1VnejBxdVpNcjBVT2lkbW1sOVdvTnFMZmxQN1I4VjhWelZQY0h4T21xejVOWlpKTWxrNXppMUtHOWg3VS04RWNKSTdmRXJvZw?oc=5",
+      "source": "Barchart.com",
+      "published": "Sat, 19 Dec 2026 06:07:54 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper price set for uncertain 2027 after AI-fuelled round trip - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5",
+      "source": "Mining.com.au",
+      "published": "Fri, 18 Dec 2026 23:05:45 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "FCC Pauses Verizon's Copper Retirement Plan For 9 States, DC Area - PCMag Australia",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEhMc0xETFdOdG4tU3lLODRpWlV5bnZ1M3FaYTNLZ1VON0NjOE9hdUlPdjNIb04yY054SGtNb21VR3oyWU9YX1hxMml2WUFhbHVYdW5hbmdMbGlTOGR5UC1NbE5UMmp6cEoxMnBnU2g2NFpiN1hCT2YwYTJKVlJ3Uk1WN2lybjdMc1VLeGlxNmdrekE0RHNyY24wLUpPNjZ4OG5SaA?oc=5",
+      "source": "PCMag Australia",
+      "published": "Fri, 18 Dec 2026 23:32:09 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Asia gold demand muted as price volatility, seasonal lull weigh on buying - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2lUWXd2bzZKeG0tVXdzT05oU3gzY3JlZldBNkxPNlpEV0g4NlZhN083NVk3T3RKSDFRMDJpV05JMFZDazB5X3M0TTliU1BMX3R5NmJTQ0s3RXY0WHFMbEtQenF2N3JCRHBtQ2JPcE9fOXBldVNWRU85RmRUc2dvWGtDNkQ5YWR5ZC1hSUZ1bzF0dmpmMU5PSHFkZUhyb0cxVUE?oc=5",
+      "source": "Mining.com",
+      "published": "Fri, 18 Dec 2026 21:24:52 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNY25fTGF1Y1FBUjFnRXBLS3NwbnB3bl9EeHFjb0E0ZHkxZFI5Z2E2RmtLUUFIVGxnLVAwSkV3Q1dfelpDTWFYaS1DM2I0Tm1RY0s3QlhfdVNJaFVsUXBnTEhwMzBhcTd0cUE1bUFBSERMdFRwMmVQYjlnazk3Rlo4TmNXX2J5QmMwM1o4YmUxVW5FUHpkcWNnem9UZHRJSGNiZ3lCTXd0dnowOWU5bFJKTzlFd2Q4NGNCS1h1d3pfemR0djBTdDltNE9lMmZfb1FjblBGS2hMNXd6Ymp3Mm9ramhPS0VNRko4OWxxNHlfbzc0SnF2bEhYZWVoOFJ3ZGRkQXRfbnJ5YXhadU1od3FDQ3ZLU05OMzRuVC1HUUo3SlNsUzg?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Sat, 19 Dec 2026 02:48:45 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Outlook to 2027: Challenges and Opportunities - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDdhSmd3QTFoN3VZcF9vS1pOdkI4SFYxVGNiVDhQVjB5aG1XbHF2R0VUQy01SGtiTjJzbUdOeDk0T2VpeHE4YXVNOHZTWHN6V1JCZW40MkkyajNwNVd4QnhyamRSb18xcnJvRG5GbHRLUTExQmdyVDUtTUlSVEpxcHliUmtxVUpXeWRHcHlYX0E2Zw?oc=5",
+      "source": "Briefs Finance",
+      "published": "Fri, 18 Dec 2026 21:12:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold, silver prices buy range - Gold near ₹1.23 lk/10g, silver at ₹1.4 lk/kg; MOSL's Navneet Damani sets key levels - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRVE5MjZpTTZzWDhPQXJ6VDBhekRWb1FXVlVHZUpFYWEwMjRlSzd0SXVSU3VjdHV2NGFvUDJyZXBtNVZUUS1oUVl3NFZiSkFNaGV3NnpIZG1pWW9oVHdubEtjU08tTGVjSE9YWDc1NmQySDEzNWRJZ3BQUUx4dnYtRVl2LVozY0lMT0lNMVEwN1BDMlBXMUZwamtlZEEyNUJ6TlFEcG1UWFBkOGhqeVhDVHY4eUY0RkJzLUJMOVhaMkxUb0dtSmxSWlozSGpJdkx1UTBQNTBxdmlEUy1lTWdtakZWQlE3SjFKN2VfTG0ya0FIV2x2Nmdfd0w5LVpkdnFHV25hbDBoWXrSAY4CQVVfeXFMUHlZWi14em9wc1VvcEktZlhzX042WV95OTMzX2RQQVB1MnJTbEZpSlp2TUlFelA0bTNYek1CRFo0cEpDbnFmNWNPQVRKeVlsQ0xxWE1janJ0bUVvTFlwXy1yeUJsRzhVcmx5eUZGZENWWjF2LUpXZlBld2c5S25RQVRLeVNXNy1sRm03d01fYUw4Zi0xQmhJUFFiRnEzRTJxdS01WVAyZkVOdFhSaS01MGZqQzhVeTBoMmF0VEZxQ0MtQjNna1Jia3ViczVabXp0VXVUUm5aRHVkOVh1Y2dFTmtIUlAta2taRUFrN3psUXhqajVndXI1LXhuUHJFdVc1QWhLZDJrRWRhQ2dGVlhB?oc=5",
+      "source": "Livemint",
+      "published": "Sat, 19 Dec 2026 06:23:15 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Morning Copper Price Traded at US$5.47 /Pound (Friday, 18 December 2026) - Databoks",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG9yMmJRdVlwXzU5cm5jcmEwQUFKa2tkRGNXdWxnZmc2WGt4eG5yckJjNHctWjV5SGZxQkZ2RXBYVEpDQTQ2U25xQU96eXRCUzFFdXhUelR6Tlg4aDhJM29zdnZDWjZ3NWFSU0VBazlaeFhVaEZhVmdCYXVpYjVLcWxMSnJ1UmhQd3Y0d3pmbU1FLVlMU0FEbGIzaFZhSXl0Nk9GTmFsZHRpNXdSbEphZk44MGFoQjBOVnJ4ekFwbUxNNGdpNENhWk1mclltLXB6?oc=5",
+      "source": "Databoks",
+      "published": "Sat, 19 Dec 2026 00:18:05 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Market projections for 2027 copper prices diverge amid volatile fundamentals - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV05ERDdkZ1d1Yk80TzVWRGJmNEljUjlRLVFkWTZibVc5RktsVDh3TjhuYkliQ2FaNi1yOVFhMmZHLWVFeVpGak1Kd2g1Nm1nXzNIOUR5TG0xaU5OVlBBb1JmUkpaX2hiNGNOdVhqVUVneXl5bGJNVWwwMGxBLUJ3WjJZSWpFeTBGWnI4VjFEanRETkhWMldGRndNb1ZTb21uZlQwUHRieUV1MS1RLWhOQUZmZkRsbUxLeXNSMWFxdw?oc=5",
+      "source": "BigMint",
+      "published": "Sat, 19 Dec 2026 09:05:12 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "District Copper (CAXPF) Stock Chart & Technical Analysis - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fYk93MDBBMzFoTzVrdUsyMTcwVGl1ZmltcnBzY0F6VVF3LVctSTdpUm1BaHU3TG9yclVEWWNqSFlIZVpNNWVpc2JXOHo5alpPWVE?oc=5",
+      "source": "StockTitan",
+      "published": "Sat, 19 Dec 2026 10:30:12 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper price slump – TACO the key reason? - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5",
+      "source": "Moneycontrol.com",
+      "published": "Fri, 18 Dec 2026 21:45:23 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Microsoft Corp (MSFT) Stock Price and Data - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MkttT3BmSDdpamVRcmRQSjJyWGdfYUZzaFBKdG0xRXJ5VGRDSXhKam9ySHJpam5lSEx3YXJaREM2cXJxVV8xQklNZDdrSVM4XzRwY09sMXd4QWh4Y0o3anE5bFFlTzJD?oc=5",
+      "source": "Business Insider",
+      "published": "Fri, 18 Dec 2026 21:15:01 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Lion Copper and Gold (LCU) Stock Price, News & Analysis $LCU - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84UDQ2YzlHX250Z2t5bGk5WnFQRl9ZbWI2VHdxSnBhQ0NLQ2lNTGc3OW9tZUZ1c1VTSy1zTHB4RFA1OVcydXk1OUI1V1F6Vkl0Zy15Sg?oc=5",
+      "source": "MarketBeat",
+      "published": "Sat, 19 Dec 2026 09:33:45 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "AC prices to rise by ₹2,400 from January 1: Second hike in two months as copper prices soar; November saw a... - Bhaskar English",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEViNjhOd2ZpY3JnVmVNenN6LVdoN2FsYmxiRjZOSVdKTTRuUmRlTXE3TUROMDVGVWM1RUJlb19nV0VxTHg1Q3NmZ0Z0UTQ0UFpiYlZtQTNkbEx3cnZzTGY5ZHZYN2Q1OW54QVlmV3BmUEh3aGlfdkJrMVNXMTVlaGpMZnRtQjJhRzRqamJZaUpSNkVsSnJmSHFrTzhuYjAwSlVRNmdRa25UUlpCaVhuNG41V1ZyUdIBuwFBVV95cUxON1UyUmFiYTlWbnlLSEk3a0dfX1BnQkhZcFluZnJvUkxXTm9kUkdHRDdQUVpTUTkwMVB5VXd5UlgyNHZtRjUxVHduRzhlZjMwTkF1RUFuUUZIeGRTOWFNaVpZNFJBeVhUVHZMdW5fZmxLbnBFZllYczBfb3d4MHljdDY0UlBvc3hrUC1ORUNKN2V6SERSSVJSSjg1WkJ5eXptbVAtSXNpNDk1c1F4dlpkZjV5VFlHeU5YMTlF?oc=5",
+      "source": "Bhaskar English",
+      "published": "Sat, 19 Dec 2026 05:11:53 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Londian Wason New Energy Tech (FOIL) Stock Price, News & Analysis - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlSjZSV3VJRVBfeU90WWU4UEFKUVl0WUJoc0NGTHNtaVkwQzJ5US1Dc2J3MG8zc0hPT0F4UjZTeDluTkV5Q2xVTF9GOWhwNy1OT25Z?oc=5",
+      "source": "StockTitan",
+      "published": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Silver Price Falls 5.7% to ₹1.65 Lakh/kg in India - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYTVHbTJUQ3AxbDBuS2ZzaEpnZlk3ZFVHc3MxZk83M1FycWk4QzlCYlVUcjd5eDY0VVdnU0RHN0JiSktNMGJ2RE50aE5BSG9UMS1MTXhQa2VpWWlfb0NZc2tRcVVXNENzSVlDeVV3TTA1ajBMMkF6ZzE1NEs2YTZiV3RmNWZfbnJqMzM2alJhelFUWGFtUC1UYTFMVkVDR0xhVXNSNlUwSHlUcFZ5dk5BY1RhS3Vtc2owRkZ0dmVWZXhUR3ZXOFdXRUtoNGo2bnR2bXVDNjhR?oc=5",
+      "source": "HDFC Sky",
+      "published": "Sat, 19 Dec 2026 11:50:10 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Vedanta Share Price - Live NSE: VEDL Stock Price & Chart - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91QTlKSUg2Y3pJamcwYkpIc2tRWWpzQjA2dzFVbEtGcVB3bXZzWjdfZHRRUlVtcDRLQ1hGamxTcGVlbU9mc0FTUy1oekQ5d1NvY3NKb2FSSTZmZXNuRnFJNEFZbHU?oc=5",
+      "source": "Upstox",
+      "published": "Fri, 18 Dec 2026 20:06:35 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "ICOP: A Volatile Copper Mining ETF That Subscribes To A Three-Tiered Construction Policy - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3RkTVRxVlNrbWQ5bkNIQzlhMlI2RjJSaTdBZF84Z0xZN1dNSXZRek1WdTFHOTg2QWFUblkyeDZSMTdJQXR3YUhyNFFxek1SVnJUeXY0RmRqeGpseXZlYy1ZMzJBbHZwNFdGVzR3ejdLYi0xdVFhVmI3dFlGck1MOEt2cDhvSUR2cUtfbWEwZ0RLTWwydE5SS29YRFZiYWpXWDl0WW14Z1U5UXpwRnJNWGdhaVRmMmhrR0VsbFlrQ3B0Zw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Fri, 18 Dec 2026 21:43:50 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPYS1kYzlnZTVjaW80Z0xXaWw0ZF90UWtLTUhxYXpNWlZjNDVYRS1UZ2ZoX1lrV203MExPSHk5TDVyRjVRejA3aUMtQ2xLWWNYQjJlcmozTjlpTnl5bFo0NFBFd0x1WTFCYTczbkVCYm5qZjY4Tm5KcDY0M3pPb2hLbXF4UWFJNEFCeklYQmRtT3B3ZXVpZUR1ZTBZQjFOWTJZZG5VWHZSQkV6UXFCZTR6cnpqQU1xd0xyVkVUTGNxcGY0TzhwTllzWU5lVjdaR1hDT0p1Umwtc2dCS2R5eDJxOXVfaUZlb3c0OHVKazFHelhTZWpLbnJ1VFpBbmtIRmFLMFZiQ2dGdVJSVmFiLTVnYw?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Sat, 19 Dec 2026 16:26:58 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research - cnhinews.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlk4ZmRyWnQ5S0dxVEJ4YzYwZ0VlS1lzRERpWUpQX0YxVXdBeDd6d1pPSDRtUnE3U0hFbVV3SXUwNWRWalZxdmI3VFBoV3FudXFWWWpiRFQ2T191eDItdWpNanZwTmNnbGw4djkzVVRSWGdBVGw0WEJxSWI4UUtObHhEUi0yUQ?oc=5",
+      "source": "cnhinews.com",
+      "published": "Sat, 19 Dec 2026 16:20:02 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Algo Grande Copper Corp (ALGRF) Statistics - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82ZjQwSmpyOWhDdUVlX0tmMk53SHg4WVNFS1h1SU92a1Jyd0Z4MzRHTVRWWWxMdFVpMWx0eVBaendMOTFRSHNVeWhSRFlsT1lUZ1lIU3hLT2JGZEtDRW5ILWp4MkVxMGdmMzJuOEZBSGs1LWhxTTl4XzlFNmY3LVU?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Sat, 19 Dec 2026 07:53:59 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Tieramet Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrRnFGUm52OU8yRmI1SGRITXJpOEJPa1RteXloQ1BRSmZPN3ozVnR2TTJ6VHZEYVkwZlRhaERvUjNFZVBHU2V3dU1HakZIb0s5Z1dZUU51eW1uQXd0U3d6QXphODU?oc=5",
+      "source": "Multibagg AI",
+      "published": "Fri, 18 Dec 2026 21:12:57 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper futures trade under pressure amid heightened risk signals and downside protection demand - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0hVWEE3NDBWeEQ4aUMyMFNIa0Y5c3NFVUJQbVh4NXNvMGREZFlZbzB3SHhNb0F4TU1xcGtycGVWYWY0V1JhRDhPeU5yaFJjeXVlSDV6SVJqN3pfVWVBUkphZDg1MXl1MjF3RzVVSjdmQ2llWlkzSzNBcXNERkVjVnZ1aS1zeVRFYmV1b1VGQm8?oc=5",
+      "source": "Traders Union",
+      "published": "Fri, 18 Dec 2026 20:02:44 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Idaho Copper (COPR) CEO Brodkey bought 14,920 shares for $9,996 at $0.67 - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFYYTNrUHhEZHR3RU1pblJLZm9TWHFmcDNfQVBYd3htQnZranN6SUhReG0xalBDR01yZm0wa09jRkQtMHd0UWRiNGMtY1RqemZ1Zl9xWlpmeml0RU1wUG91WXBMUEZMQlNqeG9KU0Yyb1RxT3NXZU1ESGdMM0Vuc2dKdEhqYVR3OEZnRFZhNkxfT2hIUkxoU3BFRUJyTGpGZC1EanBQZFlHTEk?oc=5",
+      "source": "Quantisnow",
+      "published": "Fri, 18 Dec 2026 22:16:09 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Ather Konarc price in Tirupati - December 2026 on road price of Konarc in Tirupati - BikeWale",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JbkM3Q1VsS1JKYnRYcUdBUW5vQm4zRDFiWnRDaEJSZThUYVhzbmMyR1gyam5nZUFTaEZSNmd1bVdZenpUQU5WN2FaSXFWWDZYM2VPTl8xSjRqY242SFBva0hxUlBxeHM0VHZmNkxQVQ?oc=5",
+      "source": "BikeWale",
+      "published": "Fri, 18 Dec 2026 21:00:01 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper up 25%, oil at $75? The commodity bets that could shape India's 2027 - NewsDrum",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUVlbUhlVXBMd2h4OGdoZF9CQUxrMWF0NDVqRGpGOS14c21tbVBFZnNrRlB6ZG1uTk1tajBQY2JZTTY3N2tNcGZ2VFFuSW1SVXBFeXNxX0k5ZWlIYnl3eHpzUGVZZ2xaTkdMV1MzTjVZRS1jdl9NMWZrZTJTbWZzUVEyUGEwdzFXc25EcTVzV1NmTzdVYXcwSDZUck5wYTMxQ01vWGNLUm5WZFdr0gGsAUFVX3lxTE45RWVtSGVVcEx3aHg4Z2hkX0JBTGsxYXQ0NWpEakY5LXhzbW1tUEVmc2tGUHpkbW5OTW1qMFBjYllNNjc3a01wZnZUUW5JbVJVcEV5c3FfSTllaUhieXd4enNQZVlnbFpOR0xXUzNONVlFLWN2X00xZmtlMlNtZnNRUTJQYTB3MVdzbkRxNXNXU2ZPN1VhdzBINlRyTnBhMzFDTW9YY0tSblZkV2s?oc=5",
+      "source": "NewsDrum",
+      "published": "Sat, 19 Dec 2026 10:15:31 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Southern Copper stock: JPMorgan upgrades rating to Neutral - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1FKbmFxNmVZeFk0dkE5cm9ZLWJJOFNxNm41Zk9jTVllZmU5QmE5TW9zSUtFNzZzQUU5RkpyZkVjM3pTSHByVk5rTWsxcWVGel9qN3dSbW9TSXNENkswa2FqaXA4ei10NVlHcEpJMHNSY0JjaDNRVklhdm4zak0tT3Jua2hWX3pjellOazRubi1yVHV3Ukpwa3RNZGpab2NqUnBjdWQwbGIyM3hSQVlqT2NlcWMyWnUyVWR3Qw?oc=5",
+      "source": "AD HOC NEWS",
+      "published": "Sat, 19 Dec 2026 10:44:41 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry - France 24",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWN6dkZtYjRheTl4U251QWp4cHQ1M3V2M2pTMUctYVRKbGVJdjFpSlhySW5fQkpTaVh1NlFjdFJPYWxhUFZEX2sycEFoX2xKbjQ5YUVWYTdvQjBySHpMWjFwaWtELWxNTDZ1dXVIdzc3alAteFZkVHpiX3pjZThhd0M4alFOaU1QMlFxNHVPdnhOUlNOTVh4RVN3cDQyOUFjTHpYSWlrNVFDS2Q4OGtTbVlzMVJVOWRLNUJZR3U2UXc5T1FLWGc?oc=5",
+      "source": "France 24",
+      "published": "Sat, 19 Dec 2026 17:47:34 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1lOGFJX19vLWxiT05KVWZrTkF5bUF2N0U3eWNNNi13NHJQT1liNnJzemlVSzg5dWh5MHE1d0VQRENSeW41aFhuOEIyZk1zWVJfNVhNb1FiZjRwZURvd1REcTJSM0g2Y1o3Z2V0V3FieGRHMVl3N010MzctZUU5dzFId1gyMEN5WTZoVlBqTS1CQXRPTWRDTnlQNXQtSVQyd3g1d2FkQW9zYjFBWktn?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Sat, 19 Dec 2026 16:51:55 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
+      "source": "Reuters",
+      "published": "Sat, 19 Dec 2026 17:43:43 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDJhTlppRTUwaTdxYmwxMHFWR0F5bEdTa1ROVU5PQ1BScDlPM0RteHl1RDJMTkFjRlFieFFaU0RWckxrSzdEOG9IZlNaWnZuNzlWd3hlTlRBaEwwWmlfamx3aTVQWFFEcF9lN0lmVGxsNFNTQW9XeHdZc2E0MndXT2JlYlRjLXZaU2xnS1J4RmtTUUk?oc=5",
+      "source": "Yahoo",
+      "published": "Sat, 19 Dec 2026 19:10:03 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "(NGLOY) Chile Halts Anglo American Copper Mine for 10 Days - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFiUUo5NUROc0FDWEJhUjRQc3BtOGpWMFVDSFlveklyM0NrN29LU182ZnpGVzU0T2lGVXQ4VTBfYTRBcjIyUkMzbGZjaXhuY2V3Ym50SUItQzAzbjNVOTM4SVV3bGZiQklRXzlqZ21uakxQN1RyS24teTloelFrSFRtamstcHdULVM3RkYyX05CTWozWmNSLWFqQQ?oc=5",
+      "source": "GuruFocus",
+      "published": "Sat, 19 Dec 2026 17:10:50 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XR2ZrNUltZVhBNlBkM2FrTkRlWWF2Vk5VQXdfWldDbWFOTFNCdTBaUktHem9PcU14N0xHSEF5NDlMZnd1bHQyYkFEQWdZbnV3VDR5aGJ0cEE4cFZBTHZvNTNsc281N0tlTHFhWFh3SS1KbUdwZkE?oc=5",
+      "source": "BigGo Finance",
+      "published": "Sat, 19 Dec 2026 19:05:00 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American halts operations at its Los Bronces copper mine in Chile following an order from the authorities - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHdFSzBLTE5vQmZGb3BQa24xVmMtaHNYZVl0Mmp4RjdyUW42ZmdYcEJHQ2FyZ0ZTWlVLeURVVFpNMkhudm0yWGlNQ2RHUkUzTVRlb1haMGdLQ0dBRzMzUzZTRlFBQmpEVjBqbDBlOUxyYnRtUmtBTVdKOWg0WEI3Nlg2Ty1aWWVfSDE4QkNuN0Q2MlRWbFZOVnlTS0hwZEdqMGJoUS1aRDFvaW1aWjNEaDdNTkhZMFAyNjlXc3NKSnFWbnV3aWwyN1JXSXB5bGxrd0RsX0F1NHFpX1VZUlRYR1kyUjNhTGc?oc=5",
+      "source": "marketscreener.com",
+      "published": "Sat, 19 Dec 2026 17:32:03 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry - Citizen Digital",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbEdLQlphMlQ3VjctX0NwZzZlQzc5eEU4N2ZNdkxfOW8yQ2xJTWJxTmJVZng3TWhZVUVXRzladlhjVjVLRU43TkpHYWJwTUJqelNwTVlWRjFtWDBWYlVBUjNYdS1JWEZGbWN5WE1Nbk1tek9idUV1ODFxSHppM1NsY1RFLWlZczRRSkh1QUZrSkFaaFMtQ1FXTzMzZTlKZUM1dWRjWHJpVzFUM2xVWkNoTTJFUmJ1QndiajZCZA?oc=5",
+      "source": "Citizen Digital",
+      "published": "Sat, 19 Dec 2026 16:55:58 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile regulator seeks 30-day halt at Anglo American copper mine By Investing.com - Investing.com South Africa",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1c5QklmZEJsU2RUUnVUUDNHc09EM216bWg4RTRITEV2VTlxQzNzVTc2cVVqZFpvcFpBeHdZLVhJRnN0VS1OZ2I4SnByTmlwb25Td1Fpdi12UFFFbnJZeHFWc3FuRTFNMnNaUVRZWTBmWkk5N3VlQmZwdFkwQ2Y1X3ZFVjNTRzJOVE0wVmNKUldxZmNFSkdpSFN6aHR0R1BzYnZ5RGx2b194VlpMTW1MQzIyYWRMQ19FZUE?oc=5",
+      "source": "Investing.com South Africa",
+      "published": "Sat, 19 Dec 2026 14:39:17 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile halts Anglo American's Los Bronces copper mine for 10 days - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDhkVWF0UHZjUTlia19DaElDZjZqQWliakRtWjJ0eUpKb3QyTkpzOHpMUUFyQkJEVEFDaFB3SHNKUGJZSUpMdG96VW40d01uRWd0a05ra0hjMXludm9DdlJQanFSeGM0bmVzcGdBTmstRW1nVHFTbWpwTTg5UGhSLVN5b0JvTTlYUVlwVg?oc=5",
+      "source": "MLQ.ai",
+      "published": "Sat, 19 Dec 2026 17:18:50 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American mine in Chile to halt ops for 10 days - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXM2bXljZnBYcjRtOUhzWGVFQTljeTR0ZHlRWEh0VFk1NW9sZVpZRXgybXlYYlFsOG5LQTJONklneWM0Y2FWdlRUcHdaZjUyMGRRT3lhZ25fOFZtVWF1N0xqWmlZdmcxTnFGQk1aakZsV0FLOVlEREtIT0MyRXlzbUVvdFVib1lZRHp0ZTVnX2gtem8zUExCSzBfdDB4QQ?oc=5",
+      "source": "Breakingthenews.net",
+      "published": "Sat, 19 Dec 2026 17:40:00 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile Forecast to Be South America's Weakest Economy in 2026 as Mining Contracts and Unemployment Hits 10% - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkVKZFpZU3F3aFQ2ZW5nQVFNYWJZR0oxd21QRE5kbTJoUkRSSzUwZlc5MklWdTFDRl9qNlF1S3RQNEJZR0xidThyNGtwcUk0NGl1SEZMX21LYWRjMXJ1dVRFWkdiTWEtcGd0NUZDWmFGMjNza3F5MGZlTzBqXzFUU2VyYndUUQ?oc=5",
+      "source": "Latin Times",
+      "published": "Sat, 19 Dec 2026 00:10:37 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment - NAI500",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0xKaHA1MHFCbElEQUpEdUhVejd0R2hxTHRoRElqOG0xN3NiLWpYZFpaVGRWNmtRNG9SOV80WllRdlI2R3NOS3UxRkh4ZEJuWGk1MHd6T0NVSmZuSlBKc1I4OXl0Sm0xUG9LRXVucEtnSzFnM0l6TC10WWRneEJQQWxCaVp4SXl1R1UtQWlPYU9HbXpBS1lfYlNTSklfcXQ4d0pHWDdXQ0toNGhTby1JdzA1YlU2TkIzakdsVzFDNDN5Zw?oc=5",
+      "source": "NAI500",
+      "published": "Sat, 19 Dec 2026 08:59:31 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Why is Chuquicamata considered the world’s largest open-pit mine? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORjA3bl9jY1gxVDR2blYyd0Vlb1o2Y3YtOXJPQnBPUUJpNFJlMDhFZWRQYXlEck5WZVhxT1VFQmZ5bjJMOXA3R3MxcGktQVIwemJtUEhYWXRYenVuU3Z2amt2Z2FzMlM2TEtLZG9MOTN3Vm5UM0g5UDQ0dlU5N2FES2hQZWliQlRwTXNUSVNmVnlRMmdLalAxWWl5bGo?oc=5",
+      "source": "Britannica",
+      "published": "Fri, 18 Dec 2026 20:40:43 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - London South East",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZldQTkdPTlQzZVZ2VVpuQll5UW5WZG01Q1dNWGRvaldlTXJMalVsOUhOOWhLaFdjMk5tNXdDTFA4bTN6ZElQZ3BUOWs3UDJBVG5pMmpydl90bjM0b2xQdENEbk5ULTZlZjdJLWRzXzhMaFYydlB1dDZKQm9fQlZmU1NPblFsQXVqcHdiaUJjZzBYQU0wbjU5cUp6NXJseHN5LXcwWlNSUGF3MFVvdTI0VlREMVJwZjZ5bFQwelpRX0FoTk8tdS1PcHFTNFgxdTNzYjlUSFlMZE4?oc=5",
+      "source": "London South East",
+      "published": "Sat, 19 Dec 2026 17:35:00 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - London South East",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGlEWWxhc2lIUmJUYzVtclI0VTVLNXBCVjlrMnR0ZHlSWGRZdkhSQzJaVGlxblg4QVdIdU5ZYUlqYjM0bFFvZ2M0TGpScWEtUXU2TzkzUDkyaHpJVTBnNktOWEw5TjZ0WDFmbm5mWlJSREZiNWtKejRLSEZWT3ZaRVBpZ3RJQm9IOWtIa3ZjZjhycG0xMUEzeldSelhRMnNrQWxXdHVRdl9iWGJIYWM0dXZZQUtQbkVMOWl6Zm1BTkhnVFU5enNYbXhubDBrQmZod3FXUmRCZw?oc=5",
+      "source": "London South East",
+      "published": "Sat, 19 Dec 2026 18:00:00 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "How did the discovery of copper at Indio Muerto lead to the creation of the El Salvador mining complex? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTjlJaWZrR3lJdkhBSHRPa2Z6UXNWdlpaMkRXbmZRcldlWExncnZvdDk2U0Rmd3hrNHV2Tnp1SklJb2RUTFRuaUtkcEZvLVRieE1uWDhSOXBJdjJyaTY5VnJnUlZfZlNiZ2d1LS1pNzk4ek5DZE16dVJNbWlyVjZudmZKZ2ROZl9Eelo3UzRBQVNNYU1iaFNubHNtR0gyNENZd2VpTGZSWkQ5Q29DZjVNOHBETUlfWDJneTVRdVVoeHhETjhlWG1ScF9jYkhJdHV3?oc=5",
+      "source": "Britannica",
+      "published": "Fri, 18 Dec 2026 19:47:48 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "What happened to the company town at Potrerillos after the mine closed? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY28tZnpOUGd1NEZ2VzZhMVY2NnVSY3FtTVlhTGFtV0xTcnJjckM1NEstLUVSX3AwTC1zc1d0blVwY3NZX1FrUHNqRWlBeFpsVDVnbm9ralpYdXlOTHVCWDh6RFVjSmgzRlBuNVNQeFo2Y2RXTDNsQjhIMjd5d1VQVVBDc0t4ZGVZS3dtd1pueEVWdVZ6YlMzelFaV0V6bUxYSWdYN0dB?oc=5",
+      "source": "Britannica",
+      "published": "Fri, 18 Dec 2026 20:22:21 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hamilton Insurance Group, Ltd. (HG) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUkNyV1N4MVItUmJUZjhEeW1GelVrVUpoMDE0eHlfMmU4aVB0WGx6dGhhdXJEVjFqbHhnbHZtRk5Pd2FLSE1FZmlxWFF4YWZ3ZDhwRlR5WUlsbnhoZWk0?oc=5",
+      "source": "Yahoo Finance Australia",
+      "published": "Sat, 19 Dec 2026 15:06:18 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Ranked: Gold Investment per Capita by Country in 2025 - Elements by Visual Capitalist",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGxKbm9PQmxyU29tbVJyd210TFdsNmlXTm9VYjlHSXVlal9JeXZVLUpYMWJHQWpEN3prazNQd19jaDdMaVhlOFJVcHRiMHZVLUQ4NzZlMTZqWWRoWl8zc0F4VWJ4UnFUaWhQTTQ4RzlHa0Z0d3ZDUUxjMXE1dnk0aG1QdmdHZTRHOUlkamlmZHlrOWJQQlE?oc=5",
+      "source": "Elements by Visual Capitalist",
+      "published": "Sat, 19 Dec 2026 00:17:02 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile sees new trade horizons with China - China Daily",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YSVVMdkJkRnRGSk1Ta2RNTnExNFFvRlhfcVdIMllwOTNvMXYwNFJYWUhLUU1jWUlueW45YVA1amZ2NmktN3h0Z3F4RjJRUEdudU9zLWVBUzRSZjFncVlJUm9VcjFHNTNXYjNRMjdCc2p6OU5aMmxJUjd0bEZ0dw?oc=5",
+      "source": "China Daily",
+      "published": "Fri, 18 Dec 2026 23:57:16 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "South America - Mining, Agriculture, Manufacturing - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mdXRfVzVXLUZ6U1hZb00yS3hld1BDUGNNaS02Tkh1ZUh2Q0ZMZ2lRSUw3Qk0yd3hkNEpjX253akZETkhRY0k4SmZKN2VHOV8wNEhEQ09hWlJHZEJfYWc3ZnhrR01Rdw?oc=5",
+      "source": "Britannica",
+      "published": "Sat, 19 Dec 2026 09:13:32 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American Updates on Los Bronces After Record Snowfall - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkVFZXhiRG95R3ROSG1XRURMSEtuWVRNYW9tMkx6RzlBMUtZUThLUGgyQTJNdjR1Mmt1X3RfbmI0aDF0eDlTZkdHQWZCWVRKTEJyZkxqZVVDMTJCT3BmWU1RZ0QwVjMxbmFrUlBxVzZ6M2xwNEM0cHFuY2JTRV9Zak9WQVVPMEVRZjFxX2E0TGhaQzFLSUFUV0pBZnZycG1LNXRXNnhvY1VqY2t1Z08tcg?oc=5",
+      "source": "TipRanks",
+      "published": "Fri, 18 Dec 2026 20:39:20 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "With little progress breaking U.S. blockade, Iran escalates attacks - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81aloyOFVQWFctVWRRNVIzRzROWVZMaHlkZmZRMzNYSzhmWXlNZWxkblhta21nMWxaRmY4?oc=5",
+      "source": "Howl.link",
+      "published": "Sat, 19 Dec 2026 14:32:57 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American stock faces three charges over Los Bronces discharges - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0JNeHNXcG1NYnZ6ZC1aelJxOWx6LV9YS25ZaHNfYWxHYnlSZk16LTcwOXduaXhZOVNWOFVDQU1TQll2dXhGSkxMOThPSHNIalUxUm5yNEwyQjZXS3kyNFFWVXpuSnpwRVdmcVRhQXoyaTNDRkp5SGstanlLeWR0X1Z1UnR5NnYwbDV0VmVoVm1WMWpxZ0lZOFpMRXBDUHJicGUtV2FnUDE5bTRWUXQ3U1VUY1Q5QjB1amt6R2hZVnB0NVdmNFdnSk5vcw?oc=5",
+      "source": "AD HOC NEWS",
+      "published": "Sat, 19 Dec 2026 10:32:55 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    }
+  ]
+}
