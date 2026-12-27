@@ -1,0 +1,431 @@
+{
+  "collector": "google_news",
+  "status": "success",
+  "collected_at_utc": "2026-12-27T16:50:43.150150+00:00",
+  "lookback_days": 1,
+  "max_items_per_topic": 50,
+  "topics": [
+    "Lundin Mining",
+    "copper price",
+    "Chile copper mining"
+  ],
+  "topic_results": [
+    {
+      "topic": "Lundin Mining",
+      "article_count": 1,
+      "status": "success"
+    },
+    {
+      "topic": "copper price",
+      "article_count": 39,
+      "status": "success"
+    },
+    {
+      "topic": "Chile copper mining",
+      "article_count": 5,
+      "status": "success"
+    }
+  ],
+  "article_count": 44,
+  "summary_count": 44,
+  "error_count": 0,
+  "errors": [],
+  "articles": [
+    {
+      "title": "Josemaría’s US$8.7 billion approval left Vicuña CEO trembling, he recalls - Diario Huarpe",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUVBTYTJDZVV2U1VUX1h0bE1JWWMwMVF0YXA4VWh1MEpHZGZqdWtBTF9uOWktSXZpcGZac3M2QVRtMmVzYVNsOGpLUG9OLTQ2V2ppNmo5bEQwUjFvcXhGSHk5aXFGU01VVXRDY1NxVVJHZ3dKMlVqRmxReVBuZjZxSG1oNGdKeVFqMDVXWGdBUWFSMVlveVBzVWtNTW9nR2cxWmlFbEoxMUdfMEVmVjNtRnl0OVhCN29oS2NsN3V4c0RlQ1hKMFA4?oc=5",
+      "source": "Diario Huarpe",
+      "published": "Sun, 27 Dec 2026 15:27:31 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Price December 28 2026 - Robinhood",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXRTbVNJTWhFUU1hVDl4Vm4zSVBiNjZHZVZ3VkNUeDZJaFB6VWhqbXFUUGY5d0h4Rjc1dEFxcUU5ZFhYRk1SZk1UdWJoLXNOZkFlZXQzMWNlNFBBQ3owVW55cFZJbFlZYVQ1WDZ3WFN4ak9QOFlhbEY1akY1VjJwWWU4RFRDWVJzWmNoYWRwVW1IX284Y0t3eXhXb1VJelU1Tk1BVUdn?oc=5",
+      "source": "Robinhood",
+      "published": "Sun, 27 Dec 2026 16:21:44 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Teck Resources: More Copper Might Not Be Enough (NYSE:TECK) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjVSS2VMLUVkWWFKNUd0SUsyZThqMGxvM3dncHlTLW5CVWs0Y1NPeGZRXzd6VGtOaTBGLUNGdjBkX19JeEJDdEVUZy1MU2pVMmtFNHRMaUw2ZHJrUG5JUUI2aEdfVVZ6UUlNRTZ6TlN3T1FDYkpmVjVYd0Q2NXh2Y1ZUSVN6aFJsNEFGTXk4RDg?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Sun, 27 Dec 2026 10:36:22 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHVmZGhtR0l1LTdvZ0RWcGRvS3pQNWVlLTFhWVVtdGt5eHdhZ1VHamR1UHYxOWM5bXoxVnR3NGE5V3hLUXh0Vl9DMjVaSVByMmhoM2JTQVpDNDFKSll3M2xkaHBhcVZ4UnB6dFZGTWNmQnlWRUhLTWJERmFqWm1JZE4xTEktdXRlR1QwU2RHa2hDZ2VENXBoRmZRS0ttRmU0V3VENUFjbFNfendjd3BQWi0yZ2UwVlFTRGx5TUZ0NDdGSmxBdVdxQXJiSnNRakd5YmFyRWt3?oc=5",
+      "source": "Benzinga",
+      "published": "Sun, 27 Dec 2026 16:00:06 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOFdoM194dXhkOU5pNjlQcFhkanVrdW1DaGx4Z2xYT3F3ZGJhLTl0eEJ5UzZURV8tVjZuT2M5NVM3TkJIV0lDTThIbk1xbG03LUVVYk9KdFhBVVQteFNJWVhOaUlwcktPVURveDZUX2lRWWx1NFl5MTBfVUlVNldGV285dC1iNkgxbzB5Nmp1aXN4TTFtdm82SkplRUcwWGVUXzJNMzRjTHhkcGJNUGpmYVZLZE1tdW4tWV9YcHlZVU9sX0dNczdEZEZqWGpxZVIwY1JHWEZ1TVNObzVQVl9MV1FFU2VFUXgtMEdsR0FnWjI1RTM1RmpJZzdOalkza0s3dTVYSGJqSUJLOFpYQWdINVFR0gGXAkFVX3lxTE1EcWVuNzhqNWROb2tPMVl6Y0JtaVZjNzZvVWp6TURmOXBYY3BJazhYNFlUbW1LWmNveVgzVk1RVktYZzBFM1VsWkFqOGo3OWVneks5cFRIQzVxdGZVR3RFbXdLdk03ZTZTWF9xdnRpRng0SVU0cGdTTm1EOWtQdFFfQ0Nvd050dWxwVFJOSVFTc1hjUU0yTGxDMFlKYUo4anpTaVc5eXRHLVdsMGJaNDZvTTJuWFBPaERtNW9lRWE0Y1NVeW9jbTN2dlZHdHJ5S0ZCR29sWHNUUy1ZLWE5UkxIZ3NFWmZRV3V4MWNDM09icksxNmlIOHRYN1p1MS1rMlhzeGUzbnFRWGtOMl93UFV5UEdUejI0QQ?oc=5",
+      "source": "Livemint",
+      "published": "Sun, 27 Dec 2026 15:57:34 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "China's industrial profit growth slows to 4.9% in November from 20.1% in October - Mugglehead Investment Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzRSZWpIeE5XYk9YOV84cGVLd3NsTldobm9iS3VNYjdvdV9xbWxLLVNSd2hEMkxxREhaNHZ0Q0ZUcEtnQUtKOU9lWndMeWVUWGVqY2VXTmMzNVJjQVNhb2xTcF9lSzc0d1NyMDFZX0NuVFhKTlZJaENEQVZ2eHpIdVk3a3pkRVl2?oc=5",
+      "source": "Mugglehead Investment Magazine",
+      "published": "Sun, 27 Dec 2026 15:20:30 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Ningbo Jintian Copper (Group) Co. Ltd. Class A Market Cap – SSE:601609 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMnVlSzZhMWJ2YXlxZ21rT2JPMTREQXdVczVJNUh2WTZnUGhIMjdiM1JpWlJoMTB6ZWZIdDVTRzFmaXJ3VGl1Y2lUQ3Y5MG5Jd21DSl94SFJuQUdjbHBfRU1WUGhMUXVWN2VRNTFNR3JTcDdYOWNJVA?oc=5",
+      "source": "TradingView",
+      "published": "Sun, 27 Dec 2026 13:45:23 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027? - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
+      "source": "NDTV Profit",
+      "published": "Sun, 27 Dec 2026 08:41:42 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "The Penny Is Gone. Now America’s Nickel Could Lose Its Copper - CoinWeek",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnpyVjZvek1SWnJwbXI3Zy0wOWpwbXVtUlpqYkJlNEpRLVhKdXJ3NVZ4RHRGZnhzMTV6RkFleW96bVJsTG83aUpBZEgwVXdTX1A4RFk0bmtNZzJXMk9jMVltV2VIZnRYelQ1Qi1tNFBmZ1JObzlNbzFoT1c5dGtkZkhRTGlaTEhw?oc=5",
+      "source": "CoinWeek",
+      "published": "Sun, 27 Dec 2026 16:20:32 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "AT&T customers could soon pay a new price for phone and internet - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDNMbjg4Q3daZjF2YXdzMHg4NmFIdlF1R2FXRDV1SWpWUGtaNVZ4UHBnSldHRzByTGpzcG5fUUtpY2FDcnVTS0RrZ1AwS1pNSUJVU3pZa3hYRVMtekNvUVBRLWVfSGo3OGZuMXBnSEg0NENmZkZPZ3IyMmxnMTRqVEZlcV90QUVmVUI2ZTd5OTYybWpFOHcxcmMtOTM?oc=5",
+      "source": "TheStreet",
+      "published": "Sat, 26 Dec 2026 18:07:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Share Talk Weekly Stock Market News Review, Sunday 27th December 2026 - Share Talk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMURrRWZwbUZnMXQ5Rlp0Z09tRkFpbjJKTE5xYkxLN3NWQjBtYTd6eWRvVHpESHNTSXJYSV8zdUp6QUxuZlowWFZSRGFuN19ISjh5d1pJMjM2VV93ZENzdkRSNXlBNUx3ZUdJM1hTZ1JYT19QX1VDMHI4UjdCN3ptOUhHcE0tNzlLd2hmQlp3WHdwNTVnanJqV0hlb3I?oc=5",
+      "source": "Share Talk",
+      "published": "Sun, 27 Dec 2026 10:45:07 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "How CATL smokes the competition in the EV battery race - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0o3bzFIeWVKdU9EMDhXQWNDRmwtZ0lzbktTd1BpdjRmQlA4Sm5UdlZpUmQ0X0VjSDU0RmFZVTJWa0dERVp6blNHTGdtZXZhZVktUHFINndmalgzSmpEekIxSzVvSG9ud1RDZTNxbUlrN2V2RUZjSnAtcHFlT2tTU0pTMA?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sun, 27 Dec 2026 04:21:25 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTnJ0NHRfUjdXandGUVN4U0dkSFUxSmhZeTZPTmJleGFsbWhFeVZmQ1JfYld5RV90ajRxNV8yT21FdmtPdEtyV0kwX3pMQ3dqZnlPUzcxNFNTTjBvZ0UyMHRhUzhQRWdyRTRnZDFnR1AxcDZVbjljcXpxbFhKNlQ0MVExcjh5WEZpV0hicmVWLW5mUElaWUdmWmxIUVhfX2RFRjlWbTdXS2V4by1ycmxFMkt2aUNCOF9IRWNOc01FOXRYY3ZmdHI5V0k4dHJrdEpySEZ5VHFTcS1yV2U0OGwtMlBJS3Zud0lQdzJPeUluclRlNFRWY1hmUm9XcHFEZEwtcE04OHZB?oc=5",
+      "source": "Livemint",
+      "published": "Sun, 27 Dec 2026 13:54:44 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "From AI to high-yield bonds: Five investment themes to watch in 2027 - The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R4NFhubTJLaHJ2THFEYkJGLUxMRm10LXhONmJnYzRUX2NLTVR0STg3clN1QXcyaFgzdHotUWk1Rnk1a1kzTDBjUk9KWnBEcnBUcVF0Z1ctN2c5NS1DNXM5SnhnM0RneUpYRWk4NlhpTmV3T1FpQy1nZE5ET3BPOFI2b0R1QWMtelVTSlc2OHQzWDJSMnVTRC00MGdocG1xOGk0RGloZw?oc=5",
+      "source": "The Business Times",
+      "published": "Sat, 26 Dec 2026 23:00:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeG1qMkQ3dFZhWmM2NmxTaUlQYUM3MkZyZzVycnBOc3oteVZZbW81TWVWUUhFcEZZZm0xaEp1WS1Fekp1eVhVdE9lenhSVkdpX3pmTFhFM0t3U0xuaGlzcWVzd0RBMUhoWkhOaVhfb0taa21neEVpNzFpLURtLVp5ZFNFVXlka2cwNW9tcmkxSVlnUVllM1Y2R1VucXFrb1dGYUk2czNhVVJ0aVBfeVFnM2ZhcWpDOUZocmFF?oc=5",
+      "source": "IndexBox",
+      "published": "Sat, 26 Dec 2026 19:26:46 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "From the 2026 vault: Underground gold and copper discoveries from Australia to Chile - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VdmVWdW85alBMNEIxOURkVERXcWZNYjhQNkhSa1FNeUhDZTd6WmFDWkxBNDAzdjRSVkZyN2haTmVyaTd6blJrbGF6V0lNSXVNTmh5bWxtMnBpcm4wX211T3VXWnd5WG9OdlAxVEgxUWJtQQ?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sun, 27 Dec 2026 00:04:38 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Nine deals of Christmas: 12 days of mining - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSYXZuR2JrazBfUzNQYzUyb2tDdHQxZU9hNFItWlJzWGxaRV9aclduVmFmNTI2b1Bkai0tRU51RExTalNyUENkUkZMT1kyUW9Ga0tQa0ZsaEZBcFhxR2VKTTFHS2pxM2d1cEM0bXg3Zktrdw?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sun, 27 Dec 2026 01:04:40 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Northern Star Resources: The wild ride of an ASX gold miner - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBRTUVJdHdGR1NUWm1kRGh3ejhuZy0zZ0Y5QnRBZGlYVVduVmZoSndLN0RkamhQbjRReERxcThFWGJtOHlIOGxqZlRoLURyM1lmLUZBdElxQ3NpRl9GVGRMM1FTM19JcmpfbW54cHpJN1JXNXVNeVRjWUpnMlBsRlpqUnB4dTVISXJBX19Ua0hKX0prZjNYUmhn?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sat, 26 Dec 2026 23:17:07 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "The politician who helped Botswana avoid the diamond curse - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUhxNWxoa2JwTEE5ZkpnbkJBeHhCbTZMRFg3SmVkSThKN0dBTmJlQi0yTWgwbkVNNmo2OXR5VXN6UzVlUE1MTGRmU1Bpc19RT3l0S2RHbzdyQXl4TTRucTNKQm90bkJuUjFHTl9HZ2lxMDlldE5qNWFqVDdFWmtfXy1odWRQYnND?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sat, 26 Dec 2026 23:17:07 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Out of December and back to the future with zircon: A Taste of Birthstones - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUdERVB3UlViNHp2MG8xVG5CeGRUd3dHVDUzUl96VVJvamU4eHJOcFcycG1UcEFoRkxibm0yYlJTNEN3SjBwZkVQOWFpVklIQ0NIVmE1S0huZEd2OFoxbnJVNnNuamsxUW9KYTc2SGQ4cWVobE0wbjJXTTVWSGRCZGZzcjZKMDBHUU01My1ZX1RWOWZtZk45QUs5ajA?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sat, 26 Dec 2026 21:21:58 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Klipsch Stratos HP-2 and HP-3: Price, Specs and the Coaxial Driver Explained - stupidDOPE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOME9oeGZyaXItRE1wa3JaRE1JZUxlX0VLdHg1WjlRcXdsQlhxeVlpc0VTWjkxYmg3SlpOdy15blFTQ3N6Q0FWZHozZjdvZWxYbkhUTWlnU0hQQmNEYUFQTXBScHYzeUVaOXFGQ1RUMWNCYWxpZG5UeFRZSzRMcUYtTFhTdXhBNWcxSFlXRXp2RjRhS2FrdEJydFpxZVdtZWY3OElONWVFeS1LbEVqN2c?oc=5",
+      "source": "stupidDOPE",
+      "published": "Sun, 27 Dec 2026 01:06:07 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Mining’s top 10 risks and opportunities for 2027 - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGQlJZYk42YThCUWVhaDQ2bWZ0c01wd3lDRkJlSDRjMHlMczlxZ1h2c2VEbDd6S0Q5N2ZVNjNoY3lhQ2ZCTEc3UFkyT25selFpZ0M3MmlXRjJGOFBwNmtUZk90ODVYejktZFdPUE5nTDFlNnpPZC1BR2xR?oc=5",
+      "source": "Mining.com.au",
+      "published": "Sat, 26 Dec 2026 21:09:33 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Silver Rate Today in Jharsuguda (27 Dec 2026) - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1b2djWlF3TEc3U24xQTB2cXRrNlFHeDJCTm1vZ0s1ZWE3VVhXTFFVRUc5cGR2OWEwZGdOX0EweGpJVzJlYTFUcDQ2dmVLZmt1MG1TVDNyd3Fzck51am5HY2FKU3hiT2NKQmpOQWZiTXRyaWlsMEJFZzFR?oc=5",
+      "source": "Kotak Neo",
+      "published": "Sun, 27 Dec 2026 14:42:52 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Silver Rate Today in Sultanpur 27th December, 2026 : 1 KG, Todays Silver Price in Sultanpur - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RcTdIc2R0XzBhV3dPT3kzWlFWX0gydmJlWllLZUlPUktNeHpESmxPT21CLXJqc0RGUUtPOTlod3lhYnEyYVozaGc0Q1pIWXFmMVJsS1VvTDNxRDJFRFdFMlNBNXBsa0xlTm1EdFhnTmlHcG4yUXhqQg?oc=5",
+      "source": "Business Today",
+      "published": "Sun, 27 Dec 2026 06:08:25 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Jawa 42 Bobber On Road Price Koratla Dec 2026 - ₹2.38L - ZigWheels.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zOGZoTVNrR21ZUENkenJzeWlKSzBnTThlSlVQMmgwR21JcHpkSlIxSHhxUDVMTnk3MlNwLWNZVXpUbldxbExLSDZIT2R0QVk1M2lpUXR6SGJFVXBaUXRWU05rNjJTcm54SlBLVW9LVjVtVVBwODFSUw?oc=5",
+      "source": "ZigWheels.com",
+      "published": "Sat, 26 Dec 2026 19:33:56 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Ministry planning to propose rules on recovering copper from wastewater - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtQVRaLXNhblVEbTRkOTVPMldTN25PTWQ4cGVWbWdCTW5KVk52dnBBcjRRQzJidUZKRnhYUVJhdEhrcmd6ekN5YjhGelk1SlJScFdTNnBsODFOZWl6ZDlOa0RVUW4zRWExV2l3UENsaTVSMWpfQWtlRFBn?oc=5",
+      "source": "Taipei Times",
+      "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "TORM (CPSE:TRMD A) Stock May Look Stretched After Nasdaq IPO Pricing Update - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3l5cjVxT3JIenM0bHFjMG5abVE4aGMzcnUzX3NTdDlHa3E5dzZueTdfUkRoaVpiUVJqaktwekdlQ1UzcDNUMDZLaDJxMENFNXd5N083NW1TbHBEMjhuLVQ1alRhODVZdzA5LXNxbk02cFF4N2FhbWtRRjBoMDdOamlORmE2TnN0VFdWZFhnMlZqczA?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 27 Dec 2026 03:10:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Grid operator warns of urgent need for more electricity — an... - Rappahannock News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkJVMFdiaThibXAwZGtYU3dXczJVMW91QXJZdEpLcHRPdTBoSjlaRFRGY0xZM19vYUMxLXhHWkgwN1pYbDk2QTNFWHVuR1FBTHQyNVR2UV9CSktYbmhmWTJkenJPUHFGdDlhQ1M2cndOOVNXUTRrdjN2ZGpGeTh0eXpNNzgtYjJMU0gtY2NRNDlaMzJkdEZJUTNJZVM5bnNDenVVT2U5aXdDMk1RZkVnMGx6WWdhLWc?oc=5",
+      "source": "Rappahannock News",
+      "published": "Sun, 27 Dec 2026 01:43:18 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Wall Street's 'Fear Gauge' just fell to its lowest since September. What the VIX is and why calm markets c - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNzRHaVlwcGhaTWxNZ0NEaXQ2ZnRScjhaaDdyU3FOT21GaTcxcl9tYl9sbi1aalpPanRhQWlHM2M4MzNOX0tPNmw3dnE5S3M2Y0hPSUdBLVNZUmZFX1V3R2ItbTY2T0RNSXpyZmpvekdmTFFSYTNkNFlseU9IZkd0UXNqaXFOTlVCZmgwOVRTbmZ5T3F1U0pXUnR4X1hURGNKSDhMQUVFTEgxSGt5UWpnQ0ZWQ3A0TWRoekNJbkJYS3FFUWpwZDEtbzBTbGZOYndwRzBhWTAyZ0phNHNOQWZrU2xKc3VwSHVkUHJ5cVFvcmxIZlg2cG9ldzVkVm56V0lVRWRPTzlSVWF5NVJwT0dsN0NCdkHSAZoCQVVfeXFMT1JZZUlBMEd6MGJvUzRTMHNqVE5NZV9Ed0ZfMjJiZjVzOF9PempwdGgtMzZxOHhVd19xUFg5ellQWms2dTFqQ1pkSjNteFZ2N3ZuVHBWZ0hLbGpUQ0tEalRucFU1a2ZibEhiUElXcVAyUlgtNWduNHVXS3ppcndXdXBhZTZBNlhDeV9Pa1B4dGthOU5MOUpPRnVrcHJHeGF0U253V0VwX1R2SF9Rb21JTklnNFROdGFnVndEa2RvT3J6X3FPbG1sQ3Q2WTl4REUyNkFmU2xEb24xdy1PMXN1NjhMZ0tULTBzOUc0LTY1TzBQQkgwNF9kOVN5N1poMWtySG5zY1RrY0hQXy1ZU2NsSF9zUWZCX044QVRR?oc=5",
+      "source": "The Economic Times",
+      "published": "Sun, 27 Dec 2026 13:31:08 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper heads for weekly rise on Chile mine halt - Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xdjNXSnp0V251SmZMaFQ4d041dk4zVEtRRjgtR0pQRHFSeUFPTHNuZjJGVGo5Y25QVzdSRDV0Ty0yeklCcTAxQVpVcFVmUDR0Y2NPWF9n0gFWQVVfeXFMTzF2M1dKenRXbnVKZkxoVDh3TjV2TjNUS1FGOC1HSlBEcVJ5QU9Mc25mMkZUajljblBXN1JENXRPLTJ6SUJxMDFBWlVwVWZQNHRjY09YX2c?oc=5",
+      "source": "Business Recorder",
+      "published": "Sat, 26 Dec 2026 21:08:36 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Oil prices, foreign investors' trading activity may drive markets this week - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUFqd1ZXZF80bXZOdDJZRl9URUNpcmdzcDQxMnJUN0cySFhqN0JaMjhqRzdvR3N6NlZBenFta1YxVUtDOE1YNDJLaWlJRDNLX3ItYUIxX2xNcGZPZnctVmlJMzNWSzNUN3lWeEJHaFRPZ1J2OHItNkVZbEJnUVpiZTk3MUJScU9ocVFOekplekZyQXpER1g2bTFFYzhRNjhzMHFBVXhNY3R1NEJJOXlPUXpfRmdkeWJvNmJjUHlsT0xnUExLbGNWTG9LeUpxRDBtbFFsMDRMb9IB3AFBVV95cUxORzB5VEM3WVNYSjFuWnRvV0M3cTR5akVDQnkwRUtWTi05eWlVQmxnT0FvenEtdU1FUlBycjRSV2lyRG50SThxVE55elFzSlBoaFFVTTRnMWNUd2N6ZENOYXFFbERFWWZ5R3Z4UzRFMEt0R3hwMlBoMjllVVpHVTE3aUpOOUt5a29hVmRseGpQdEVyV3lFZS0wTk0zQ2RyTlJyaXJlTU9aaHJnZy02WXdFTUdHVXNwLUREa1R2QTB5Yi1UUDBxZUV2Um1hRTEyUlNoYjgzSUVjNnpDZWV4?oc=5",
+      "source": "Business Standard",
+      "published": "Sun, 27 Dec 2026 05:39:15 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "House panel warns about DGMS staff shortage 2 weeks after Bengal mine blast - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUHFlbk1rLW4xbkE1em56OWpPUWtpWUN5YU93Q2RMRm95Q3FBMVl2UWZrVGZRX1UwSmV2VTBHbmIzdy03VzhqZXVUS0g2LWlkai1hX0tVN3VnNkV0ekRuNmJ3b0VMdGF0M2prRzVZTkxDLXpIODd2eGRMSklGT0c5Qm5JR3FwUTdLcjN2b05kejI4ZjVTbzQwODRQU2VjRHFLVG9FOTdFLVJ3ekRwNC1RVFVXem82MUpJdWpNUjNmTUhjbnlnckNmYkxEUVBsWVVLcVIzSVlKQdIB3AFBVV95cUxNOUJSOG4zX2VLM3hQZzk3S1paZG5KU053aGZYczJlM2Z2VEJYeDZEc1JfYll6d1FYOC03RktiSW1vbERvc2lNZnY4XzVobkd5ZHQ3eHNET1ZnSEhsZWY5RDR1bGhjeVJzNjFmZEIxanpwQzIwTTdjRDVtZTlrQ0FXLXRtVHNmOHRiMkY3WFREMjBRUVhqSmY2UWRqYVluUWxCSk52LUtzbFdNRHJMTGsxUjRiblNxYUhyVGVncHdEUl9mWC1MbTZMcTAtQlBoXzJQcnVRbFh6RWUtOWsy?oc=5",
+      "source": "Business Standard",
+      "published": "Sun, 27 Dec 2026 06:23:19 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "3 Critical Mineral Stocks Retail Investors Are Watching Outside China - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVENYR0JKUmlMRDB3U3BsS2NqQzFwWE5XWVNOSmRUSnlMRkM0LWRDNkV5NlJva0JjSE1LNXN0NkYzZmE0bVNEYll0c1hpUGV0VXNLNkVLcnNYRkR5al9kdDh0S3poZlBZTDlZMGc3VmRab1ZjcE85bGtnRndMVUJSTzJJRHFKazlSVjNtOUNSU09SUlZnY3JvcGFZOE1oVk9VaXdRVXhySGRpVlpTYTA0cXFRNjVydTg5cTdhRVZYdG5LRDR6VU5jYy1jbmo2WDRpZGlJbVF1SnNlcjRo0gHiAUFVX3lxTE1nc2ZKN0ZuQTFKLUg0RkpDWGNsVXF2WFNGNDRON1pHU21VYlV1Z3JiXzIydFRzWGNoWVNwdlV3bFVpd0ZmbUx1S244OVVNZ25JSjE0OUZwMDNWOTdvX2R2NGRINWFPTXhOMTRoUzdrdWlxT1RsNWU4UHp6aks0anAyaEFuSUdsZFRTSm9FVlZWcmFOd1ROZHZjQVU5eTQ0cDJmMnFwcUFST0NUVmwzS29ONWxWWlVfLWg3UUlVSkZzT2Ffa0hwQ1NrY1FyVXNSMG51RkRTR05FT1FTZzk5MkRaS2c?oc=5",
+      "source": "Simply Wall St",
+      "published": "Sat, 26 Dec 2026 21:11:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Olectra Greentech bags ₹800 cr order to supply 700 electric buses to BMTC - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbU5TOC1RYkZsSUVuUW1nX0hlcEFtZG16Q1Znek16T1NaTklpVUhzSmFZR0U3UXNwakFSN1FZbElPem1lMFZINm9iSE9lLXJfd3FtaXYyU2lvUUNia0hHREJqY0VtbGR2MXBERFRJcmVneWFPNEMtZ2dGakRTLTU5VDlwXzBUYlh4dDBuNmtULUl3eGR6Z0xfajBFS1hzRXpvbnBkckxtMDd6N2pKUFpBaENfVFNCTDlid3gyejhMb1B6bm81NjNweXktSHRKWGtubFFDNGptMNIB3AFBVV95cUxNZlV1SDczUGViZlFVSFkwOXBMTl95X1RRdHp2Vm92SmNVMnJ0aTZzdG04Wm9fc0QzVHZzWlRuVV9QN1NTMVR5ZEswWnd3Si16Z1ZORnMxZWowRmJmUUVjYXB5N2tPaHg1NGIybXM2R21CcXNJeXRGRmwyT29CdTB3YjhyZXdtZWxfOHdvUVZ1UEdzQTl4TmxlYVB5UmVYZFh2V2hsRDlmZ1VyNm1ZOXl5blFmR0xhbkxNMVhOeE05TVNUVVpaZi1ieUQzd2pScjlKelJSOTh3MDRuV2dp?oc=5",
+      "source": "Business Standard",
+      "published": "Sun, 27 Dec 2026 07:19:05 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold price is the biggest bet by investors in 2027 - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUlYZl9MTktURmo3OWlHOVF2Y0JMWWpOUTI5c1hDWHRIRHZQZm44VTB0bjM0QWhlVUdOZ2dMZmZRTG1yUFZNa3gwWFZJakdIQ3F2MU9IeDBkSVZGRkhQT09rWlY0NU13a2VBTG8zS3FsUmtDOE94Q0NBRUpjZFVOVjlqNUxNcHZOMldXWnltU2h4R25pdS16SXhMeUMxOGRONXVPQkNjeDdjVEhG?oc=5",
+      "source": "Laodong.vn",
+      "published": "Sun, 27 Dec 2026 10:55:40 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Shimla issues 98% challans online, logs 3,508 drunk-driving cases: RTI - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjIwUDRvQjNpTkJJaTFJS201UlYySGtSMmZwdm82REtfdVQzc2hSU3ByenRDXzk4MjlIa1RGZkRndWsxTjZrMU4xN3c1RldFWjdJNGxpUGxXWjk2cy04S2NLT0xxVnB0M2wzaWw4TU5KdHYwZVRmcjQxV1J2UVluXzdMZzZSUDhaamI5VXpCMlNzV3VUQVMzcm9EV19udlVETjRGVVlhazZNLTNORFQ2Mmk0elcwT1JYY2JraW4zRHlRT3VsOFgwdW1NZnjSAdIBQVVfeXFMTVRfbHA4YU1vVGhwMzdEV1dUVGhzbWVqV0RvWUhOMmRfZU5KdkRacEREVEtOT0lYNFdIcGJRN3dfMm1hWTVwanlhVGFES2NTSTROVExUY2s1QVJ4YTQ2VHJELUswWnhYTTNBODl1S1FUY3RvSGVWYXhtTWdYbGg5aENSYlg5eFNwejNuaTN4T092U1pOR0RBY2p6WVVNS2lQNnJCYVdOc05sWjBuRU1BMUtCdzRzdnRXX0llcUlsQnQ2RUFLNWE3UGg4c1hHdk16NkVR?oc=5",
+      "source": "Business Standard",
+      "published": "Sun, 27 Dec 2026 07:45:26 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Sheikh Hasina to arrive in Kolkata today, security tightened along border - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl8wZzlMUnJRaGpOQndTekI0alNRZ2JvTmdOSXktc2ItYUkyaTBzUjJ5ZzFYZ1ZOMHBFb01MU3ljc0daQnNoaFY5RFp0bGFZS1RueFVBcm5jQ3ZoV3hHMzdUWXBxN1FxWkxJR050Tk5SVTdFSm1rZVRVZlg5WkJDc01uLVlablNVYTFXUk1LeE5tU0NiVGZTV3dXazhBdEI3X2taX3pVWFlBYUJqcnl2Wi0yUDRQQ1p2dnNsTEpxTjBIUERrMW9DM0FSajVNa2tFLV8w0gHYAUFVX3lxTE5LNmpRaC1CNU93bGIzcFQtWGl1SXpxOTdEbGNHMGpSTXlFaUhFc2I3YWtYUE1sRjFIRmlXUEpKUjN0ZGs2M1N0c296Z0tZTnpwRXA5clhON0xMR04tQkhGTEN0SzdfTk9DRDZFd2s2NDRmTzlzRzBDS3phTnFOcktFeEZZajVnTy11akhHUGJ6NWt1QkRjd0hPOE9YWEQwX2xZQlBVbHNBczFacThHZUxpZFlRLWIzODBia0hDWElLdklSSjd4eld4d1Nrb2Nrd054Wm12RHF3TQ?oc=5",
+      "source": "Business Standard",
+      "published": "Sun, 27 Dec 2026 06:37:06 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold and Copper in 2027: $5,000 Gold and $15,600 Copper? Two Metals That Could Rule Next Year - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDVmMxMDk5V0V3Qm13WmpIWXlyYXRfRUxXRy1jSDNQY1VwYnB1MFhCWFloOVhtamloTzdJZHRDWTFtZFRFdkJfT040Vl9DWUlqWUxoMFN6Z2o0ejRLTER0cnJucWZXUQ?oc=5",
+      "source": "theopenpress.in",
+      "published": "Sun, 27 Dec 2026 16:11:44 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Metals Prices Today 27/12/2026: Global Copper, Palladium, Platinum & Silver Update - index.vn",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdzBjLUxGc2FIYUxic09XMEM3YUhvQVNpaUF0Q0NKSmxDVXpvOV91Rnl0dFZjcjU3RVVUd3NBSlc4ajNtQzU3X2JEaWN1ZVdXV2V5dzFyN0FYX21uMWlHZHNEQUpNS2pHRkVnNjBfMGtVS0pjZllUcUpNQ0FkdE1ZVTVZMFJnMHhZc2JKZTdHMzdRRGhrdi1YNHpSOF9HdWFDUmNxVnNxMloyRV9kU3o5SG5aRVJQZGFfdVVJUXk5Mlp4akx6SXJlNFVrX2RYeGxTTVQtQnhKY0hTVElx?oc=5",
+      "source": "index.vn",
+      "published": "Sun, 27 Dec 2026 00:20:04 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold Rate Today in Faridabad: 24K at ₹12,741, 22K at ₹11,680 per Gram on 27 December 2026 - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zT0ZJOVJobHpINk0wQUcyd3VfZFFIQUlYNXp1SU16bUtlYmVROEU3WlAtbUt3Q1drN3JTWDBZbDgwRjU0UGdzYXBpOXlkQ19aZlBNWVcyOGI5bjBSMzM2UWJzam5YZVRHZGcxSw?oc=5",
+      "source": "theopenpress.in",
+      "published": "Sun, 27 Dec 2026 14:08:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile to Review Anglo-Codelco Copper Deal After Mine Spills - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0FFamlzYWMzRjBXZ3FsUDJIbVlBUWhmblNKdmZGRl9NRnA5OFdvMXpmUXFMLVhHTHlPNFpJdVNNLXJZSXBfaHQ3S0QwbXBXRjhzM1FsRDE3MmlfbHdXWVZQa3ZyVFhhekRBYW5tNU9MTlJRbGgxcG56bDFUVjZzR2l3d01nYk45Z2t3MFVxZTZoY19vLUdlSDFPQVhfTFd5YWZRSnZuSC1lSFVSNGNj?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Sun, 27 Dec 2026 15:50:55 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine - 104.1 WIKY",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQUp6bFJzcTFvdjdVMHdZbVkxRHNmRmlVbkNHZEJ1R3N2R2ZyMkZWY1RqVlZiWGNlX2s3UVhjNWw4NTIyTFhWVGNWX3duYkhzMmFKbU44WDJuYTJZQURsYWZieW9VSktUYWljRFFMVTRQUmFyc0RSN0hHTzFoNXdSdmdmelMxY2FOLXFXQV9NTktBR0piSjU1azRmZHRhVnBvc1M5MQ?oc=5",
+      "source": "104.1 WIKY",
+      "published": "Sun, 27 Dec 2026 01:55:43 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Liebherr Tower Cranes Stay On for Decades at Chile’s Copper Mines - https://megaproject.com/",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0dmMWhiS1FNRXpYUmxVU3pzbFdBQmxGYjJKd1pvaWFXSHJUUFFsdmVENGdFSzFmVG9yTW9GNnhFcTZBVWNhM2lUcmU4NjJ5QWFiREpGeEttTkdBcUxHdkU4aUxCVzlDUDkzU3lLWkJ1SmVWMkY1Nm4zMVZTSlNOUWhuTGRWWV81cV9XVTB3MklZZlBGY2xGUVZqeHlVejkwaVo2bWZ3?oc=5",
+      "source": "https://megaproject.com/",
+      "published": "Sat, 26 Dec 2026 21:35:43 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine - Bilyonaryo Business",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmVRMUtPcnNiS1d3WGw3djk2cDM4ZzEyQTB5WkJ4YXJoN0ZzTXNocnc4YnFza2ZLR0ZZcnYtOGRYWEJUYUp4LVlnM1RIc3NXZzBQTXh3NVFTQXlwOHpWT3BpMW1Fa21LY3g2aENsNVd2c0w0aDBJU2YyZU8xV0pSdDhucU1LWndfZENrVFB6Qi1VY0FKY2dYbS1kV2dzZw?oc=5",
+      "source": "Bilyonaryo Business",
+      "published": "Sun, 27 Dec 2026 03:03:26 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    }
+  ]
+}
