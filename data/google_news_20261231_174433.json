@@ -1,0 +1,782 @@
+{
+  "collector": "google_news",
+  "status": "success",
+  "collected_at_utc": "2026-12-31T17:44:33.719081+00:00",
+  "lookback_days": 1,
+  "max_items_per_topic": 50,
+  "topics": [
+    "Lundin Mining",
+    "copper price",
+    "Chile copper mining"
+  ],
+  "topic_results": [
+    {
+      "topic": "Lundin Mining",
+      "article_count": 9,
+      "status": "success"
+    },
+    {
+      "topic": "copper price",
+      "article_count": 50,
+      "status": "success"
+    },
+    {
+      "topic": "Chile copper mining",
+      "article_count": 26,
+      "status": "success"
+    }
+  ],
+  "article_count": 83,
+  "summary_count": 83,
+  "error_count": 0,
+  "errors": [],
+  "articles": [
+    {
+      "title": "Production Delivery and Metal Prices Put Lundin Mining Corporation in Focus on the S&P/TSX Composite Index (TSX:LUN) - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNXl1OWpib0F0QlVtMlJUWXhxMko0T0NaeFltM1RjUy1yYUkyT3Ntd2xBemozdzZUN25XWE91dWszbDlUVG1RU2RjbWVQek94RzRvRmtzd3MtT01MUnhPYXM5N0czbkFzUjJNdjlKbU5tbmtzSDJEYnE5VFoxaWFIX3ZEOUphVkEzTHJmOEt3SEJrYWI3UHFvOWNOSmVLMlF5djdtZWFKazl6LW0xelZWYU5jbk84a1FOd0JuSEJBbTdRTzNHVmtIT01OanRrVm1SQVJuY0hXWDFpUm1HemxUUENUVUtvUk0?oc=5",
+      "source": "kalkine.ca",
+      "published": "Thu, 31 Dec 2026 09:57:00 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3cxWkl3NG1FRG5zRGVOWGZyOTB5S3F2ZHRyMUY5Z2IyYURGeEx6WDkxajhRaTc1NmNhNUlCZ0syWHVtOFN0YWpXNjZERjJpeGZPcE9SOVduMnN1Z2NsTHNLMFN5czJJMC1BQUdEd1VIQjVXYlpiQ0ZYNElqQjRrbWJ2dW55NEtPb0hrTjhyZGpkSEw2MDY4TDFRRXNSNGVPVkVON09HNWk4VTF3VFN4M2s4V1RNM3huVzdHSTJrdEV2NG5PWHVENzJseVc0Z1BraGRzNERTblVMSUVJdnk1NEgwLUE?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 12:20:38 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Canadian Market Down Despite Rising Commodity Stocks - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXI0VEM5YzJESy03RDlaTnpNYnpFSEJwNTJ0SnRMT0dLbDcwazdNRjZIbWhBaFlyc1p1bnFpRF96YXBiOENaQUt5Z09UV0lqeVZLVF9MNHZnZFlVSmw5MU8yUnhmaXNhTlp6aTA2aTNaVGNSQTRhU1l0SE1ZZUJvYXdxUXZ4eVRGSzdJVA?oc=5",
+      "source": "Nasdaq",
+      "published": "Thu, 31 Dec 2026 16:32:00 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "TSX opens higher on final trading day of 2026, led by miners and energy - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmdwcnB4Qi1fdHNIOHdwbVNtZV9rc2dXc2FlR0s1c0REZ2NQLXdBY3ZiWTdEQ1BTV2JVdHZ0NlVBQXd0ejQ5UnE0Z0UwRWw1Y0YzWXE5SUIxYy05RzFxLXRJWjVzd3dtSEk5ajJqZTFnZ0FoWnl4RTFDTWw2dTlJYnpMSlA2V3dUR2VZNVd0Z1U2WVFDU0VicVg4RHlyNnk3czRPTWM5dmZZSTVodXZ6S3BvdWJjRkJpT0JNUTZZaS0?oc=5",
+      "source": "marketscreener.com",
+      "published": "Thu, 31 Dec 2026 14:34:07 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Vicuña copper concentrate excluded from new US tariff, unlike Los Azules cathodes - Diario Huarpe",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEdXNkJyUG81UEpOR0NrLWVKZUtjbTEtVUhLZWJtbkN2UjMzS0hNSS1IMUFGTWdjeWt5RmV1VWpLMDVuV2xYaTdZR2d3ektuV0Y3eUFwVlBhd2VUdVdRMmprWjBDZmVjQ3N6RUJzZ2ZyYm9VbDZtWGtmMWlvVmtNZkxjZ0FlTnp1OWVEc2toamdtZE5uSG5wRVpUT1lmTTh4Ny1xMlA1VHF5aHhlRGJLSS1MUkt0aE5GelFUZ1Z3?oc=5",
+      "source": "Diario Huarpe",
+      "published": "Thu, 31 Dec 2026 15:08:01 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "BHP Group (ASX:BHP): Vicuña Copper Investment Moves Into Construction Planning - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORVBjekFaeVh6bmVCSWNPZFZVeG1iWFBvdjIwOUJNOUlGNF9PTDFST29wR1U3NnRsbkstQURFd3pYLXpldkJCSGNjeHl2bXl6clNPalk3MGkwQzB5OFZYTHBKXzNvTDJjRzlzNHc4S1ZpX2FQMkpVNGlhcmVkOWJWZDJvdFk0YVBVNWRLNjdsSm41T3p6LU1SaFNteTdBeVRzTVlzcVFKWUhITUU5Unc?oc=5",
+      "source": "Kalkine",
+      "published": "Thu, 31 Dec 2026 11:46:00 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "San Juan opens public consultation on Kopano Cobre’s Libertad 2 environmental report - Diario Huarpe",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWQxanRJWXhFUmZvVFZQOF9jMGZxX3dNbjhQQ0pPS1QtVjZ6LXFfMHliYjZVNTZZMGpQbFFRc0sxd1hHT1JXVkxEekRvWC1OV3RMdVg1aTFtMjZ6Znk1dmg1WThpdXBuSkRmLWgyMWZjM0g0dUg0Y3FSY3k0WTZwSHZxdjNTYWVhTDF1NzZlQnE4QXF0cy1qTTlYWEVTZk5jRmdXejZTemhsREIyMGt5a2JNYUJkX3p3VmQwWTZPajdtSGRUZGNETkZn?oc=5",
+      "source": "Diario Huarpe",
+      "published": "Thu, 31 Dec 2026 00:46:20 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "BHP (ASX:BHP): ASX 20 Mining Major Wins Escondida Approval for Copper - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHkzNDVwQmFzYmtLdUhrR0ZVdXVLM00wVEU2YnJwM3czcFBkOTZ2NnNlZGc2cHJsSld2aklXVFptalA3WjNWaTdWM1VhRWZKdWxJZG1pWGFZdV9Fa3F3N2tWN1RydjV3NzR6bnlUNnVsYnFFenVLb2JmWEFfQXh3NmE4UjdISno1NldsOUhwSGRHQmQtUWk3bUVBTWJ3VzJNWnlWbGpPTTVSazFkZEE?oc=5",
+      "source": "Kalkine Media",
+      "published": "Wed, 30 Dec 2026 23:31:00 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Lundin Mining stock names three executives on December 22, 2026 - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnhJclVlN2I2MmYzc1lVdEdGNVpzTDZ4VFZ1TU9xY1p3b1k1bFpBdjVURzhfWlRrQWxCb2drTXRPLVBjZ0hSUmhkbnNuVzhkc3RTYWI0eFlGempDTGhqRk5SQXlvX1EwZ0RYVTFpVlB1Wlg4RGhpeEVOQ2RxYTFLbEFVeUlzOVpqQ3g4QUc4Y3ZtVmpNOW5pY09Zb25ZYmJ0YTdxSUQzZEJ6dGozSERoSkxBNlRtTTBQUjhBcExB?oc=5",
+      "source": "AD HOC NEWS",
+      "published": "Thu, 31 Dec 2026 03:17:52 GMT",
+      "topic": "Lundin Mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 31 Dec 2026 15:42:29 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 31 Dec 2026 12:52:18 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% tariff - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 12:53:24 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+      "source": "NBC News",
+      "published": "Thu, 31 Dec 2026 17:20:19 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Jumps After U.S. Imposes New Tariff - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 31 Dec 2026 11:15:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump’s Tariff Flipped Copper’s Whole Year in One Night - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 12:37:28 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump's 15% copper tariff sends prices soaring worldwide - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVN1Q19FSzFKOGFuYzdVdWJKOFl0S2tlX1dsUVJDS1dQNmVxaVpwNTNJUkw2SVA3c0Y3bjJFTUl3Q2J2SnhRYlZtSGlqSXc4andaTWx2V2dtUm00OWlXZi1KdkIxa21vU0VkZ2ZMcjRNODk4Zmg3RTJ4d3Fuc1FROGgzZ3FtR1E1M0lNUlVCUHdPR0tiZWNwa1d2a043czB0YXhnRzJ5enZ1RllFSXRrdWJMMGhSamRNMEI4MVVEeUgyQlFz?oc=5",
+      "source": "Euronews.com",
+      "published": "Thu, 31 Dec 2026 10:30:36 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices jump after Trump tariff announcement - Axios",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5",
+      "source": "Axios",
+      "published": "Thu, 31 Dec 2026 14:50:39 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices are surging. Here are the winners and losers in Trump’s latest tariff action. - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnlMVE1ZQTRXbWlmYldZeG9iR1JJZDZLNVlib1lpdmVxcnlwdmlWb1JSUUFPaGQ3bmNNcVo1V0o4ZExrWHo2aEZRZk5rWVl2ZnNZdUtJQTF5XzdVVUUtQjdJRXMyVms3aFNMUkdISWNhZ2J0VER0YUQyd3J2RXgwcnoxdFNGbmdzcS03aTloVnQwbjQ4Y3NuNTZKcEk3WGZWM243UUdfbF9UYllOQXZjRmZqT1lGQUJXQmZURXJtczNwVnoxRWptTXozLV9uUQ?oc=5",
+      "source": "MarketWatch",
+      "published": "Thu, 31 Dec 2026 09:59:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "White House Tariff Spurs Copper Price Surge - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1hDOEJqR1Q1OEN1N0M1NEg5M3ZIREJibHJKX0dIMFJzWUtzTFp2WVV2bHRrRlpOOGMyQmJGYXZZTVVlOTBIWTdXWGNzcERDWGlabVlhbUZNaUM3QkRTeUpiNVYxOW45dnVnX1BydzRrMnNkTXhBVWhjN1l4dTdjeWIxc3NlaUFaaVJzRTUzZXRpQQ?oc=5",
+      "source": "Briefs Finance",
+      "published": "Thu, 31 Dec 2026 15:07:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Why Vertiv Can Price Its Way Past Copper Duties - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2lNaUt6TkN3RDRKSVRRd0Q0aVFMZmJlMExlQm9Pd01iOC1keXNwRUZ1b2lOMmdYMU13bDJURHBOYzdrRnAwOWdIWVpCazhFZWdZeUR6VnlBX0Z2LVJiSy1oeHFjYVlPX3MtNl9JMVhYRUl2Zy1GSy1hV3dpcnpUdDRGLUdxTFlYN29Ib3lHdG1xNXI3NmhCUy1GZ1pYMFhGeDFZQ0F6aTFHRU0?oc=5",
+      "source": "Trefis",
+      "published": "Thu, 31 Dec 2026 13:11:42 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Price Forecast: Trump’s Tariff Sparks a Rally Above $6.30 - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
+      "source": "FXEmpire",
+      "published": "Thu, 31 Dec 2026 09:24:13 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper miners rally as Trump tariff surprise sends prices soaring - Proactive financial news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMy1MdTlCYUtjNFNMUV9mSDZnUkFRSUVaZUpDRVc5eGY1MkJDOENFTmVrZldlNVJuc2ZfWHhQb3J3U2lXaTBzZFpTNko1a1JlRHlJQnNBWXdPLUdaR0MxaEhpWUhnSVY0b2toNVhGU01FRy15bVpMLVVjNU43T2VZbkIydEtzeU5zZmJIa25vYXdlc0h4LWgzVEtFcXhZYTJpMWpuZnd0LVJxUG9YYVQwWVV1RGlEcndVX09DSUpKS3pZRE5aaG51TEFrVDRDWGNiQWc?oc=5",
+      "source": "Proactive financial news",
+      "published": "Thu, 31 Dec 2026 15:29:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper surges after Trump imposes new tariff - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+      "source": "Financial Times",
+      "published": "Thu, 31 Dec 2026 09:57:46 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump's Tariff Jolt: MCX Copper Price Futures Jump 6% As Trump Sets 15% Tariff On Refined Imports - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTRiM3RVMHNmYWotVEdrQVpLdDNpckJtRTc2VThOQkRFZnF2cEo2TVJ3UnRpcVVaR29LWG9iMERIc21MYmtCQXBKaThXM3QzUHRLU2lEMVB2TEtTSVdOMFFrQzJvOFA1T2YySU1NcnAyQXduWWZqSkVEdWxaczZRc3RqTktzcTVNX2dzeVR4OW8wRF9YaEdIUmdDakk3WTAwLXN3YjJyNTVrc3NCNFJpUHNUdFR6Z3F2dll0QnF2a1pvQdIBygFBVV95cUxNS1ZYMDhITzVhbXNBbUpKNGxPd1p4VS1JUlVidmZUNXR2emlHVUtVU1MzNTlRSHNtbU5FSnhfSVZUdFdYSWZBQnl6X3l0Y2taS1BHalJsa1luVWw0VVg5T05MZUpfN1FlckZLQVFtcW1QMVJqQ1JmaGNVOUdMQ3RWMHJ0T3RZMTVGU3NmZzJ1U0wzb1A1VEtGTExEWUFBeXF4X0Zucl9IWi16QllDdjdVeE44NzZxb0oyMXI2dlVucUUwN2MtZVJXNjdB?oc=5",
+      "source": "NDTV Profit",
+      "published": "Thu, 31 Dec 2026 03:43:25 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Live Take | Wall Street Slips, Copper Stocks Surge. The Next Big Trade for 2027? - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTDRsNDNhZXJBLVRBaktwRl9YZ0NGNW4xR0JfTEswT0Z3R2ZVWXZNclJCRnJUSXZOSHFLaUJXVWlmNjdYanNZV0F1OTZYUmFLcHlJT2cyc1FodFJiSkx5cHBHbzdjUWpkNXVmOE5xd0EtMHVpWWJyYmdON0daRk8xRS10VHFoM0p3ZmJoQXE4SUk5S3QzUWlUM3VTSlhxaU5nM19RVDFjcmM3cTlYRnQ4?oc=5",
+      "source": "Moomoo",
+      "published": "Thu, 31 Dec 2026 15:55:02 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump Drives Markets With Oil and Copper Jump - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 31 Dec 2026 15:01:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices jump after Trump imposes new tariff - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGRNZTNGdndIVjhQSHFTZTR5dlJEam8zUk0xYVJNNHNwRnI1bGNVQ3IxY3hVUTRMeVhHeGs0R2JDU3d0d1JNbkRfemNFWG0zM2MzZmpaMHp5eTl6bkJKMFk3RUhHc0FtbGM2QzNHS3g5cmFJdC1yVEg2a2ZqeXJpZEl5R2xXYW1SV0NJUDJuS0xILXhTYVdLOTBCZnM3ZUVwVGZNdGZMUFBlcXkwYnZFa2diVGp0ZkJVQ2c?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 16:34:44 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile vows to raise concerns with US over Trump’s copper tariffs - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnpfWWE2dkZjWU9KQjV1T25BWHo2TVd6YlZDN2dfZm5pWjNRaTI2azQ2aHJ0MW1tS2lfcUJnR3YxeTA0aGVmQ2xYb3c2Y2k1RmtBUmZadnl2SkFnQ0dNZTJ4ZkJiYWw1cHFZRmdGenlXczdLdUZ3TUdtTnhleTRvN2F5V1lMMmotUUxnWlVMWVJGUjlEMXc?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 31 Dec 2026 15:52:30 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% tariff - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM25WNkt4OWFabmlBMF9jTlIteDlRNERxVkNoS2d1U3NvMjZfSEs4TWlCUExRVllPTGdJTk8tZGg2QTZKeE5GSlJMa0JZWGQzU1Y5dVNFall4dkN4bnhnS3E2NHVyc2V4NzNYaTRWX1FvelBmXzZVOFNxeXZqUlFUWGx0NjlRNVZONnlUcFIxbjdCXzQwRnpSVnctazlGSkM4V2NqYmRHUllYdmpLaXVkaUNraG8?oc=5",
+      "source": "The Detroit News",
+      "published": "Thu, 31 Dec 2026 17:05:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "When Copper Carries the Small Names - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnVMenY0d3RFX2s0Uk5ySTdNZVl6MHY1cEZ0eWlBLThiWVZ4bEJuenp4bE5HNEVjT0RCVjBiUEZETlB0eHZfek1lczk4ZU82dEpURHBxYlZFMzBPX1hnd3FwSHlxclUycjdLckNNLUx3VGpJWEpmaUJzdjhubngzSlJZUEZjZnZfZElyU095ck5ubS0tNDFIZVYzVDVSVFE?oc=5",
+      "source": "Quantisnow",
+      "published": "Thu, 31 Dec 2026 13:45:45 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper’s Tariff Rally: The Charts Knew Before the News - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTM4NDd3MFh6UVl2T0xfelY1TGpjSU5ZZjN4WE5ibW94bUZlWXpIMkVsdUpGck9jeGNuSl9zSFQzNDVTc1Rrb08yVTYxbmoyUXRDb3ZxUTlqT1JNclUwM2dKdnJ1U1oxeGVSbXBQX3MwREJmMGFEQlN5emhpcTUzZjZzMTJ5Zld2Z2NlYkhpQ0o1ZmsxOWNCcXFpT2tKZklxQUZaUFl3?oc=5",
+      "source": "FXEmpire",
+      "published": "Thu, 31 Dec 2026 15:36:46 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Midday Need to Know: Oil prices spike, copper surges & more (SPY) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSnJHbGowNDZMcXppSV9oTE5nVndTdTRZREU1MHE2c0VTajM0MVVKdWZ1M2NiM01uU3VoMzUyRjEzVG0wZDM1eHptajR5NlBESzZ4bGprNnlYanBVVGlOQVJjUGQ2bGdHbHhaS3NmY0hQclgwVk90NUhFU3hwc1hCMHBuOWJ3eDcyS2wxZHRqWGt3YWJHX3laeQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Thu, 31 Dec 2026 16:30:23 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "US copper tariffs deepen global supply divide - ING THINK Economic and financial analysis | ING THINK",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdjFqT01Ga0stQXd6a24taWtVd09pLUhMRk1vWjk2WlpmV1BkaVREZVJzdG5GZ0xCZmlZcWZXZmZ4SllQNFVEM1dIVG1GamNqWUpvdjh6bUxhOXIwZm5nR050S1NBUnZuSTNMNEJ1SjBncXBlMWF2Z2FUNVBRUnhpR3c2NA?oc=5",
+      "source": "ING THINK Economic and financial analysis | ING THINK",
+      "published": "Thu, 31 Dec 2026 11:29:27 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile’s State-Owned Miner Struggles to Hit Annual Target as Copper Price Volatility May Widen - NAI500",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazR4UXhYSlNsTy1sMFR4RUlLMFgwb2x6VmczMHhLQTBEWmI3alZmUWNQV3pnQ0dNa0V1ZlpVaV94RFZDTkJHbUNFOWlrN3ZwWnFJNjk5WGtrZ2l4YkJIYUxFcTlRWmxlR2RLVmx5aXBsRVhwX25QX214bzZyd0JRM1VUekZSTDhDcEZRQ0JzaHNZMHEyV0c2ZjZPZ1dWNnhfM0pfS1RPQWtRUjdJTEtQa3JqWGdqS0hKWm9zM3NFcEtRbFU?oc=5",
+      "source": "NAI500",
+      "published": "Thu, 31 Dec 2026 03:00:51 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper jumps after Trump imposes new tariff - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdEo1MXdzVUtzOUVOVUFmeEN6ZlZSbllHT3RxOHFKcUlaTDJtenIyTWV4UklwUzRyaUlwTExaMHNXd3h6QXd4R19rVDZJRXdYX3FOZ1hrOWNIRFdneXpjZDdKU0VDampiSWNIU3NXNUQ?oc=5",
+      "source": "Financial Times",
+      "published": "Thu, 31 Dec 2026 05:48:45 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "US' Trump tariff on refined copper sends prices soaring - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0xMSWs4UHczWmtmdnN0ajNQZzhhRXdFMUFaT19ONmhBVjFDN0pRcGVEcXVyWlVKRzdmUTZxT0Nwam5fUkVWVXFpdXR0M280ZWIyVy1YOVpnTFdOX2lWSTdQWDF1Y0xOTk02V3R2SWlodV9XaXdkVTkzbjBXVzhRa1R0OUZXRE1ZdERRbF9wdjJxZXM?oc=5",
+      "source": "BNamericas",
+      "published": "Thu, 31 Dec 2026 14:03:43 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices surge after Trump announces 15% U.S. tariff on refined metal - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9neXF2dXotSFFrM1pqREI5UFYyeTBTanNTMjk4am5CdmVuUzVRY3Uyd0pxeEhtc29IMDVBOGh4TkNDWTNsTXNKUGcySkNId25nVV9YOTBCUFo5VHlyMUhCMFluNGI4Tl9aTzdNUHBLcEY?oc=5",
+      "source": "Latin Times",
+      "published": "Thu, 31 Dec 2026 14:27:20 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper Price Surge Masks the Real Economics of Trump’s 15% Tariff - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkxrb3o2aUw1aEJIRWFlV0s5c3h6Mml6X2NUNTFiOTJfRnpvaThHNWExc1g1OHpCMnBmYnFvbDhYcnZsREJwRDh4UDRoOWhlNDJiTHl1NndyVzJEZGVuWVBtVVFtUXRoVU80bTgzVTk0NkJ6dHkwZVpHaHRaS2VteEFvQVljTjU2V0ppcldtREVPR0JCUDZ6bkR3QndydVlRNTBWSjEzT2ViZTI5?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 31 Dec 2026 09:37:56 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices surge 8% as US announces 15% tariff on refined imports - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONm9ZTHhzNmEwaTZTSTNURU1vcUNGZlhjbGNkVzdGSXJ6ODNQeUVRaTdXaXlRNkpybERzVWo4LUpHNkttRzQ4X29ocHJTUDNKTEtjTFZWWXlfcVY4UWFFaVdRSzZZd2lwbWl5cFJyS1l0R2NubmIxOGhOLW1ldFJLczVoaERYYUhRWDh6TWJ6R1lwTVdhYlRZbE8wNER3RnFCVGpsaFl3?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "Thu, 31 Dec 2026 13:53:10 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "BMO Capital comments on Trump administration copper tariffs and price surge - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWW5rQldtYVZ4eVdVNWViZWhpWk5KR296WS1mclZBU2lPcXBrS2ZWS3Q1V1hQRVJMVXNfQnpRNFJhdEt4ZWpBLXc2cjMwX29jampWMWpvWVdYWV9aSFRLRVpLa04xb0ltMm9tOFhIa25QWnY5SjU5UzJna0g3QUxHcmNxeXBPR0FEcFNXR2lMSGFrMlBudEx1S0NnMW9rOFY3SzQ1VVo4dnlTZHBPd0Q2YVRxd1M5a1I0emRfRHoxZ1cwQmxOdDd6d0hvZ1oyTmVFMExR?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 31 Dec 2026 11:57:40 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "US tariff policy strikes like a thunderbolt, copper prices surge violently [Wenhua Observation] - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZnUtUW0zWVpDLWxBbEJDcjE5UkNHM19zYmVySHM1c3hxTzJqUGJKMWJuYnRwVjVHOTFXejg3dzRVenVOa2JOSzZjOHh4dUhYS2hua1dLRG9OUDg5cmJvNjZZWW82dnBVWjMzeGZnd3lrVzlySW5pSEtjQnhVeTJnRjBQRDJURWRhVkd4ZEM2X2x2YVN1YWFqRjZ1TzNpckV3VVZJczJfRXZveEJVREtsZFVPZlJmSTNiMERKTVRMd3VfMEdlV1owQUdHVlF3QTQ3aGRiOHp0UkU4Z1RXc0l1a2xUOUlrTTVBQXRpNFJ1aW4tTU1nQ3hWXzhFOA?oc=5",
+      "source": "Shanghai Metals Market",
+      "published": "Thu, 31 Dec 2026 11:12:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ1NTRXdtY051eE5oTGYxbEpLdHNwTFBQaDR5LWFxaVlYTFdhNThDbmZiQTJyUEZzb1VCOEM3Tnpqenc1ZVlnVE8tc1RNVjFGV0F1ZS0zaWd5N0ZHcHZjN3lzeXV2OFI0QjdNeHZwTE4wVm9qd1Vab3o0dWVFQkFpVVhRcUY2Y1hxTHFhOXg0ek5iSWlJYm9UQ1lwZ0FqZkdDNHdfVGdIMmFmNVNDX3NvbVQyUk9rVXlaUzhRUzZxbzhlb1JXOUs2VnVQQQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 14:41:03 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "15% Copper Tariff Gives Domestic Miners an Edge Over Foreign Suppliers - Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUwxdWNyUHNBamZnRU5CT0E4UHFwNFlhU3pYY0lZQW5LYy1xNExYM3JvdWppUHduR09tUEd2aElwY0hTTE9Ba1o4aGdybWxiY1l1aFdIOXFzZ24yRWxHdmlDWkxfNHdUaFpWel9fQ0FtaHZjTjRjRy1yQS1CYVlPdVZtaUQ1d0ZodzM4MVBYaURvSVBzRkU4ZEEtbUUwbnVfUWhiRFV1Yw?oc=5",
+      "source": "Crux Investor",
+      "published": "Thu, 31 Dec 2026 07:42:15 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "US Tariff Sparks Record Surge in Copper Prices - Newser",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3ZZeEtpdjNtUGpLY2F0TnhqOVVKLXBFX3ZRNkhwQmZxTmRNUU84STBpbFNmUGM4bVl5ZW1QQTVmY0paSlhSRHQ4UnNRdVdtRjA3NVJFZTd1TFJDT3lfSERUWmZXX3AzNHQ2UG5sdWhHQmRlaXVseWxwcXNMcnFVVExpNXJ1YWRGWHhFUkZMSno?oc=5",
+      "source": "Newser",
+      "published": "Thu, 31 Dec 2026 14:29:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices surge as US plans to impose 15% tariff on Jan. 1 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHVucE5lQXJYV2hUMHBMVE41dmNFUklUU1VUVFByX2FkZFhoQVJGQW9aRW5zLWRzeUZvcHdHQzFuakhnbmJ3MG9WSkhKNFVzVjVnMEc1NFhEaEk1LTFuUTVWelp5UEhjTDBraUdCOWxYdHBTaE94X0JqR1EtYUtzNm5OWWs3ZjlzalJJMS1YbmtfOGxvRGdKZXBrZFhUaGNnYlY5MFdvd2Z1MXM?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 13:50:37 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices have soared 11% due to new U.S. tariffs. Who is feeling the impact? - Oninvest",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVhOYVNmNlhSdC1QbUFZRnk4V1JtWHdHLVJwQzBJamRVdDU5SWkzV2puZkdIMXdfUjdvd3A0LWRoZ0RNT2lFN29DY3hyT3EtdmZqNUR0RTJZWGNFVjJ2N1FVTEF6eHc0dmh5MHAyQmpLTWEweVpTeUdCd180M2ppaV9qM0NPNmFEZ2czSU5IWDdaUFprVk9USlFGM2NjLVRlSmh6akc4THZtemtQaWc?oc=5",
+      "source": "Oninvest",
+      "published": "Thu, 31 Dec 2026 10:39:37 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVF5amxDRWhNaTVYMVZHS2VFM25fM0tfYU9YZUZnY1JkNGtvam9mQ3RiZVFSU0xsb1pxVk0xTVM2V2VVdldNM3N0MTBWdzFDOFFrUmpxeHM4ekZ0Si1tX01Fd3NQU3hXSEc3SEtvVDNCSHg1dnJpejRTM0ltRWxTbFpLM1lvUGUtV3pSUURhckFSSGN2RHlleGdwbkJKN3RT?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 31 Dec 2026 13:23:38 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices soar overnight after Trump installs new 15% tariff - Washington Examiner",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlVhVEFaMXhTSmJSNTB3eW1vcG1JWVF6LXdJYmJxYy1Ld0R4NUVpTzcxN0J0UUJJcGJra1dzdVN5dTRZdHNicG5UdmUwczZrWmpvbVh5Z0R5RVdMYlRzODdERTJ6YzY2SDg4WVNiNG1ZRDgyc2lpN19jeEJzTjg2Y0pjaFJxcTVEUElPampBc25HbFdSNmVXYkw3YnowT1ppVjVuWF95ZmFodUIxeFd6b3E1MA?oc=5",
+      "source": "Washington Examiner",
+      "published": "Thu, 31 Dec 2026 16:10:38 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold price dip spurs buying in India and China - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 31 Dec 2026 15:26:46 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump Imposes 15% Tariff on Refined Copper Imports, Sets 30% Rate for 2028: 31 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPak1zQmVKYmU0T2J2SE9hREh4V2JibldvZEhiYjVIaEd0Mk0tTjNuOVF1S1lRc1pQSGktRUcxQ1RfWmRoQnNMamRBY2dHZ2FPVnd6YzJVejhJTExhQmNxakd6RU0xZVdpRlNJcDQxVV9MT0Q1b0RDTDF5Szd6SzZEdjFsY1doQTFXeVBWR2tyaWFaOG5WZkU4Mks2aFhySU5TMlhwSk9saXBubzd4N0ZtZHdwNF9iXzFELWtLalZiTXpCSjNvemZGTGxlNXlKeExud2p3?oc=5",
+      "source": "NewsCord",
+      "published": "Thu, 31 Dec 2026 12:32:05 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "[Brokerage Focus] Soochow Securities: Bullish on the upward shift in copper price中枢; keep an eye on Zijin Mining and others - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdm5UNnNWZ2JsV1RCX2JleFhmcEpPX1gwcVA4RkZ3djdFbHpmYzJnSk05SjQ1V3JMeFZoSllMb3RGc2pwSUZ5eXBUUmhUZ0JiWGc4aWhfWkxHX0w2cGxSRU42REhSX2NfMXdCbmVuTW51VUlCNDBsZ3FNN01SYlJnRHFOcmxQeFBtY2lQVHphM3hvRmNBcDl3TUFEUXJiTWY4XzB2Qmg3a2FBTFVvNHc?oc=5",
+      "source": "Moomoo",
+      "published": "Thu, 31 Dec 2026 07:00:59 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013 - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 31 Dec 2026 14:03:45 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Australian dollar blips higher as US tariffs boost copper price - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPemloMzk3UzBQSjlrUHhNLU9hQUgySDlCTEd6RG9nSFE5WWpYbjMtSjNpbWljRHdKbzNjbXl1TzB3QlIyRW1sSG55dUR0OGxEcGdnVmdQalVOOWF3b2dMMmRRUTRzcG43VE1WcnQ1cFVDcV9YcldzRXRjWktqZU1DaVRtV282T1I1emR3NFljRWVrLVByWFNRZUVtLV9QUnViMFlraWFTLXZJSEhxd05xYmFXM25vejRnOXRtMUE4aTN4YmY4cy1Kbm41V2VWUQ?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 03:58:32 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028 (SPY) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRU5QLVdIczh0ZHRoYkpmVWFjeGxvYlItaDdYVF9YUVdXc3BKQ0dnQTdBZ3I1NHNxM0J0Z2M1NzQ3Qm1ONkxSMDhvZVBvT0d0N1JERkNWbjRvWTRNRVF5a2o4LWR2UDJsRFpoNVpwdzBLcnAtOVZ5Y3ZickpudkNOX2xqZ1JwQ0otaFFQZURuWHNON1BlVXgyMTRXVHFtZGNYV0lCeWswSjdyUQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Thu, 31 Dec 2026 07:31:14 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
+      "source": "Kitco",
+      "published": "Wed, 30 Dec 2026 19:22:19 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Year-End Settlements Quiet Market Trading, Copper Price Surge Adds Insult to Injury [SMM South China Spot Copper] - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQY01NTjI4bHN2bWVfS09iSF82R183aHhGd2tnd1lsSGZaaHV5MDRiMk90bXpwNjRPb3c4SC14TDYzS2JFZm0xUXBfbGtJaElVWm9GTUJ0YUgwbjMzZmRBbXFfWUVRZ21PYkRVTUcxRGozM1RQd054SFZpX0JyTDZCS0p5clpVVjdQQkU5WXk4ekF5YU5CZDhNVTVfTld4YktQR0tnNV84T0pjQ1l0Y2VPbzVyNkxub3N5aGUzQ2d6Rjk4RFg5TVJNbUtrNzZNQklEWXZjRDFmNW8yNlhLdnUxUXRtSkVsSEplUDU2T2FuV2RORWRmd1JDRXJxeXRmZFdSMkNDcWpUeEQyR01fMlU0REJFRQ?oc=5",
+      "source": "Shanghai Metals Market",
+      "published": "Thu, 31 Dec 2026 03:21:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump turns up the heat on copper: Prices jump over 11% as fresh US tariffs spark supply fears - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORUg4VzFxWUhkZEJHbUgxT3JPa1hzODdGRTJLRlB3ZWE3TzE3UjE0OUVMaE1FeFVwb1BJN19XSjM1cS1rRTVhQ3U2bXBRcDBiLU9iQW45V1V3YzlwTW12d2tyQUZXek1pZXdkU3VyM3o5bktoV1VYZ2ZTWTFWUVZrQl8xQVR0enJLeWxQOGNaUHB0UGdfTng0SEszSEJkWTl5MmZ4cmxsbnhaZlhybF9TRk9yNThnQVV1dXNsbUp1dW9aTXJUQk1tSVJYTkJFYW5TdUtvTnMtV2pjTWZ1dkHSAeQBQVVfeXFMT0VJLU9BZXFneFYwQW5vRTF6X1czQWZyTHVMYXQwTlVYTE84OUpmWmh5WE5qNXdEOUlCM05xb3VlYkVKWElUcGh2TzlEcWM5ZnZ2MVFET2Z0YnFEM05OOGNhM21ET1JvYnV1REt2YW51RUh5Wm5SeHozRDYzYnFrc0RQRkE1REhCQ3lhd25wYXdWekc3WmVvX1hMUmRsVXh4MFRsb3VZWjlPYk5vc2w2VkhlaUkwZ1RFWGRzZ2VIT0NJdVRiVlpRVUIxTUZXbGhzSEU2eUhZQVBiWmd1X0EycTRJa2Zr?oc=5",
+      "source": "The Financial Express",
+      "published": "Thu, 31 Dec 2026 16:12:14 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action. - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnpoZ014X0dkanF5VVI4bUhDWGRfcmlfdGNpZmRET3YxQVpCVEs1aE95azJqOEJXYnUzUXlxY203d2xMQXpwdkJkc3dwMDE4ajA4OHNUQ1lNRjloZmM2Um56ZnZ5U2hoN1hURTdrT3piTFZWTXhzWmNmUG1xTkJoQ3NWdVVCdU1LWHZkWUdrajhYYWlnMWhyY2VuUG96cEJBSXBaVDVNdm9KSnhteXptVUN2d3hQWV9UU1lLcHlZem04TmVkdHhuMWR5YXlFelRGcFVwRkJrdC1BaVJoYUE?oc=5",
+      "source": "MarketWatch",
+      "published": "Thu, 31 Dec 2026 09:59:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Is the Copper Tariff Trade Back? One Thing Stands in Its Way - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1QwZmtqbzV1a2M1ZUk0QzgxQVhHZnY4ZWJyd0hUdUwyZnhRaUtkaVhWcmd6cmZTbWZDMTV0eXNEd0lqc1VVamhmaUttN2RucUIxME9XSEF0QjNheHRaMTd0N2s5UzhIcmtNMUpqOHlkWm9BUlZ6MldQNGg1QzBHcUpDT0FGVXlrZGNlN0lCMXlySWtUNENuck5mczBkWUE?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 06:00:00 GMT",
+      "topic": "copper price",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American Sets Up $100 Million Fund for Chile Mine Spill Victims - Insurance Journal",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRTWx6MU9hOVRwY0NvMS1QcnRqdU5maFlzazRUU3VXV2xadXpPUURYVnNSaFpORUZwcjZCNDhhRnQwbnB2UWR2TEhoTW9WT1EyQzJpQUpFMU1MQnVoRWYyUEhuVVBidGNEc2VvbklOczlLbTNReTJ0UlN5c2tsQQ?oc=5",
+      "source": "Insurance Journal",
+      "published": "Thu, 31 Dec 2026 06:14:50 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGdVUUxfSjV1UW9POUJmRHRWTXRiOS10YU8wLXhWNTBjMldTdFp3UkZHN3hCZ01ZYjBmRzQ5aGpZSC1ReGxRSU96d3dMb1VuWGNxRzB0cGR6TGRUQW9LV0pxYU5fekZ2VGx6TXJYTkU3WDZJc1kySm53VTZQOEYyS3hiT24tTmZ1ankzUTBEdUFmelM1NFl3NGRycDc2bjhHUHc2c3I5TDg1N1MzS2lOUGZicjloZ9IBuwFBVV95cUxOZlpPUVJVRjZMc3JxRGdBOEQzckZfMkJzMmNWWnRnOVYwMHlhQlhvTjNWeVlwaTlXeV9zT2Jxc1NOZlV3V1hEdnFqWGR2TEppeHlqVHdFd3I5ZnktcEY1aVRsQ2pGZThiMi1TaHROc2VSeUN2SW40aVdOeW50d2JSV0ZfTDJ5TFhXQmtRLUtYcEd3ZnJWX0FGcjUzcHNxcy1PZ015dmJqM0xQcmltbW5OTE0tdkw1eGVJdWxN?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Wed, 30 Dec 2026 19:35:22 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper eyes Chile mining; targets 12.2 mln mt/y ore by FY2030 - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWDF1REpSVGRybk9pWjItZXIyWkJYejBlM1E1RUI3bW91Uk5zVXpyQS1wamR0NkVFWG8yUEZ5WHF5OUN2MEJ3czRrZkZueUc4U253Y0NiOUREY29IcEEtcmttMzVwUW8xMnBDZVdqcy1CYzdKRDBBWUlnYmkzazJ0eXZCVkZZcWRyalctaS1aam42UVFhOW1MdDFCaUFjNWU4azNwUklGM1lvanFZVUNOOVdNYVZEN3JKekFSa01nTmVuNU01ZF9oTVVHeU5QZDFDa0cwRVpQWjVxcTQ?oc=5",
+      "source": "Shanghai Metals Market",
+      "published": "Thu, 31 Dec 2026 10:29:00 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Mining shares rally as Trump’s copper tariffs send prices rising - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXBwTzlpVmZVeEluMklxUTkzLVdQampvV0ZjdVQzZklwUm9tMjdHWXVjcWhsTXFPU0FXeWtLX0Vnd05uUU1WdDB5ZEVwSjZESnpnQmhsT2tQUmdRVUJxMENXcG1ybEVOUkw3VEVtMktqZzQyMXM5S19sWDgtdHNadlRzRzBlaXlXUmF5LURrOURFUUlhVVYwSTFnRHNOWEgwUFdFdXpPVzY?oc=5",
+      "source": "Newswav",
+      "published": "Thu, 31 Dec 2026 10:44:57 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "BHP wins Chile approval for US$5.15bn copper concentrator - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2hsekJES3NiTjhzeEhILTdGVFVFR1hGS1c3SDNXZWJrcUpFUm1fNnZRU3lkQXBOSWt6SGJvTjAycVlqQmVyU0w5aDNUOXo3RjFLeUl4T2dZTGwtQU51UDZFMGZ0VWhFOFVaRDNoZ3A0QVFhcjNqTXlwZ3VZeEszRHJIazlCRWhtQ29sOEpFWlN1M0FP?oc=5",
+      "source": "BNamericas",
+      "published": "Wed, 30 Dec 2026 21:10:10 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper weighs buying four Codelco blocks in Chile - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2tlM2lkRVBWTktTYUZiLXNEOFNBOUpWNllNaDJsWjd3RklMcUdzQVg4U1d6WndnRzJMYkJxdXNwSER4M0FCOVJRamFvQkJkMkdVdFZQUF9VanA5YjRPUkRyaEt4OGR3OWxHZGpLMlI1d19zczlrWWp4V3FZTEVhVUFXbk44eDY5S1E?oc=5",
+      "source": "Mining.com.au",
+      "published": "Thu, 31 Dec 2026 11:06:07 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American announces $100 million in urgent relief funding in Chile - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXozNWpiSDN2a0x0U2FrR3NpemxKelJYX0VaY0tRZWlIZzFMMkNWanQ2cGJ6MWM2NEZucUZGV1c5LXhfMHVleHhhVlY2ekU1NFFpQ3VVbkdBc3RxbHlyM2FxNnhfdjRHdjhDU0JfZ09UOHM2dXNmLXU0MVJYTXRPSDE0SndvWHhTcGNjWjJTeUtDdlI3RXhTcA?oc=5",
+      "source": "energynews.pro",
+      "published": "Thu, 31 Dec 2026 08:20:08 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American to provide $100 million relief funding after Chile mine discharges - Classic Rock 103.5 WIMZ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQkRvU0EzVHpkbDlYbFh3YjVYX2tLb0x5VjBNN0xDVThrRXZlM2xkYXpWZ2lQZDE4dlRDUDNHUE9EdUVaTVpQWUU1ZzdaQ2V4VnpqSG8yWG9hdm1iUzkydnVMdFZlY1d0OF9YMnVVekwwWl9vU2RkcVBrazRROVJsRW1Xa0dIRHFpQTZESE9sMDNoeUFPa3dpMnM0MWE4WUVWTklrX091UjNwSXdxekE?oc=5",
+      "source": "Classic Rock 103.5 WIMZ",
+      "published": "Wed, 30 Dec 2026 22:35:17 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper Targets 12.2 MT Ore Output By FY30, Explores Chile Mine Acquisition - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3ZjVUZjU0ZrbzFkT0tsQzJISnBhWkRMTlZ4QmtFUUxZdWhPTVdOMXJDUWNVT2hoR2h1UXNoTXFlYXVTdDBoMnpZM0lzVXZuWUQxNHRvdG0wX09weXdiS3hfdi14aVNOMEhPWVlKM2ZVUGVWSFBiUzMtbEx0MWxEZXdBNTdEQ05BTldpUFlOckhiRTJKUHBVbGVnS2ppY0lzdHJ6ay0yY1FVZmhXYXNIakw4T0N5VjNDNXVjY09XVEM1SWpEZWdRaGNTUDFLNTktTGZtYjJDRQ?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 10:31:08 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper plans to take over Chile mines, eyes tripling of ore output by FY30 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMDJJcVdMVEhPalAtR0hKcU9oX21nOGFLZWNGWEVuQnhZMnVqS1lWNU9LNUhpNkpEYi05NFNJOUdidzcxeV8zZ0oySzVsUG5lYTV4cG5EcThYRHZocmhhdkM3dHlxNHRmNHZRcnFvXy1STkI2WE9FQlJjbWNSRmJCTkp5cUNrMWQzOW1mOGgtbDdtUmhtVElLVW9IUlBPdTBIRmVMRTIxbFNJVkdNT0JWQmN0UmstZEN3eW5aMndmb2hubHIxNnlMc1dIY0ZYR2Q3Q2drbkhfOHV1Sk1sXzRLZHhsRzhsRGRlOF92bGhfdnVtcEJXTjVEOGd4ZzdvRW1pVWpnM0ZB0gGLAkFVX3lxTE9tLUxIVDFNeG9XM3hnUm9rb3Q4TElqQkpFajlrNkxsZjZRQUcza19JUGROTmh2RDYyd19FSlJ3WW9kaGxzTW52dU81RWdWaUhldFVQSENkOHBOdlpVbWtWTG05RlJGdWZEbk9kYzdneVppNllaeWhmcUh6TjhiOEFJNFRwTWM0el9xRXZTRTZFTXFvSHIxWmpGTF9mQ0NEdXhzU1NCTW5UcV9CQk0wU0xpLS1JUEYybjU1UTMzb3VWYUEzd01pVGNBUXg5b0VxUWhaTmtINnhyampmZGdoYWVTZUgyWm5nUXBWbExiQ0Zza2Nkc1JLX3lvbDVVbnpfNUx2bWZwdkVOVlNfTQ?oc=5",
+      "source": "The Economic Times",
+      "published": "Thu, 31 Dec 2026 06:12:15 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQelZpRFFhS3psZFNldnk4NnpQbXNMa2x1STVVX1kxWmFuamM4MTBxZDRsbnA2MnZrSm54aTJPeUZIVU1zeVk2S3doQzFUdzV1bTJUR2RWNWszNE1icWp2eWRfR2tDLTNpYnY2ZEttenNxS1liV0hWVHUxZG1MLWtyT2ZqVkVaX0lyRTNyOHh4X2R3NTFVSDJDdE5yMVhkT0JTM3pJQzJzTDB4emJPdjlOa1VpMDZrMWtHeG45UWZIMElDOExWNGRtczJVN1RWNUt0eFNXOEdTMU5RVzhaVU5OQTAwN0RDajRPbW1uamtKRUk0OGRReng3ejA5SF9CNzNNbU54RWpZYTJKa0dMUDNadU13?oc=5",
+      "source": "Post Register",
+      "published": "Wed, 30 Dec 2026 18:36:53 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Global Copper Mining Market Outlook, Demand and Future Scope - Spherical Insights",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOR1Z0dFE1MXdVMF9LYWlmaU44RWo0VWhRSzh3OEFsbVhhUUdTOEpLOWx0RUJwd2NoRFM3cVJpcTBXM2lXLVAxXzVrMFMyVmZWZTFJLVNGOXhES2pTUFlsUENUZDZhcGNHd2ZxaGp4N3E5T2I3ZGppMllvLVFPOGtNekVYX1kyTHF5aUZZaDlMcTZzTzdocHA3RndLZ3pCVzVUZ1NDaW9LVlpjc3lXLVl0UUFTTF9vaC1KbDZSUURkZWE0ZWV2MjR4ZG5qOXRSYTdXeHNYbDF3RENIT0syamxsTWg2VHhOQ2RMZ042T2NZVXlTYUw1akZlaUR0U1pVUEFJbFpsNXln?oc=5",
+      "source": "Spherical Insights",
+      "published": "Thu, 31 Dec 2026 14:00:23 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Trump’s surprise copper tariffs send mining stocks soaring - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmc4QVhKTEtlMjVxak4zWk0yblFuUEdwYl9QbXpoUEs3Mk1BdjBhdXp5eTB4aTA4NDYxR1htN2xoUkI1RUFsQjVnUF9LMklVQktTY3hOdDVpNWFSOUN1dGFIRlJwemUxTGtQajN6YjFZS1EtT3ZhWVNmakR3dEJZdGM2dHRmTHB1RU1YSjVHQW1ucm4wazc4bw?oc=5",
+      "source": "Invezz",
+      "published": "Thu, 31 Dec 2026 06:00:54 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile - morning-times.com",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUm1BYThSZWVLTjVVRFJpY0ZRcHpOSjVuMXhFQ1FCUThvNDN0R1ZuemRkUEJGTlpGUkpzNmtCTk1mclhtODlvUzRWNWloQUtYMzBVTDZMNGlMalc5elFVSmQ1NGFySS01RkwtSFRmZk56X1dWaUNIOEVVeUFlWVF2c0xxUjZxeEpxRGI5N2RPVmpUNmQ3cjQyTVZtQXQyV3ViVlJoLW9vRTFwSUQtbzNwYmFxRGlXczQ0ZG16M0VkczRxVVY5NUVhSWVsdUR2UjZBUDBWZ0RwVnhZWGl3NlJNTVJmYXY1NlpTb215aFdFUktYbGxGTnYwQ0NjcWRiVHk2a21Ka2d6Vm5nNEpfYTdfNHAxUWxscWs?oc=5",
+      "source": "morning-times.com",
+      "published": "Wed, 30 Dec 2026 18:36:53 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Codelco risks missing already lowered copper production target - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnl0cnZjU2VaamdubTZMc1FadGZyRTZhdWk1b01uX194M3paTmx0aU5KMHRRc1hYRlVCNDUtalg0b0tKN1dkb2hGSWd1WTBGQTJqX3NDN0puNldZbG5fSm0xcG5waXhYdXY3OWZaRGVJcmpKc2hvZlROcXlURlBmX1NtRQ?oc=5",
+      "source": "Mining.com.au",
+      "published": "Wed, 30 Dec 2026 23:12:08 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Chile approves BHP’s $7.93 billion Escondida concentrator - Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3VybENNcXh6N1QzUHZlcWo5c0hoWnctWjZOVTI5QXRzRWpGZk80NXJNZkZkcHRMU3hIV2gtV19vWWlucjZ6Z3dqc29weXdKRWJvMUxGRmNHYjRTOXVxZ21Wbm5RbUFsRDJ4bG9SQ1VkbHNTWkIwT0NXakZiUWVYcng4TWg?oc=5",
+      "source": "Mining.com.au",
+      "published": "Thu, 31 Dec 2026 11:06:07 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile - Traverse City Record-Eagle",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNX0E1aE1tbG1kVlBfVkZ5SExhUkFfeU9IalJSYTYyWE9qOWZ4SDhUMjcxXy1kcFhMRFZfTS03NTdfdTI2OXN5X1pkN3hxbTRLYmN4eHhVRFJLN0QxSEk0OXZGWnl5bGFRUEtLV0kySl92ZkNpbXJqZnNXbE50dzBaM2ZvcVdSc295TzNLbEV5b0VnbUsya1NrMWp5Y2FsOEJ6V0hJN25zVGJvVng0Sk1iSWdSbnhUMm9nNWVNNngyYnhmWF8xQklpUGNrUURhcEpCRGdCcjdhTUhKbm5nZUZaeVNPdFZiR3FTUnVpYjRXNGFTT0dlUTd4Y0NiSDVPVDNoTzhoRW9jdy1wZjl0QUktWUdaS1U5Zw?oc=5",
+      "source": "Traverse City Record-Eagle",
+      "published": "Wed, 30 Dec 2026 18:36:53 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper eyes Chilean mines, targets 3-fold production rise by 2030 - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSEhxM1lheE1RUVEta3Iwa1BMUGJYOVNRUlNBTHYtbXFfTVhteThHRl9MN1p6ck1oSHZwWE5xVnotWU5uNWlvdVA0TnFFZENPck53bXNiY0I3Zmd5YmtkU1hhWlVhMHd4VzJSSFNRTWFwbW1ubm1OUmFzV3VRQWhmMU1Cb3MtaXlIbGdDN0xyVUZhTVBIX3hGSlB0eklWVGJFeS1Ob0lnYTEzVnhabFZnRjJRak9Fc3NZeDAydUtGZUFMY2VYNnN4eFBxUFRlQTZFUi12OENaSkdaOUXSAeABQVVfeXFMUDZjQWRDZWRyalgyZ3hkdnU3VWVycHc4SDVEMkNnTUhMTlFrNWJYZWdqQ1U3MkluRkNZRWZCZ3AxNncySXlSTWMwU241eDFTcnJ1S3BaeU9CcTl5RmhIdi01RXRpcUVnQjFvLTUzX2dHbmNodlZfMHRzSGh2bmtuMDVDQ3B0cUIxaG5xMGtOQlZUTTNYTjR6WGI1am44MkVROHpsWl84YTB5THliaE5xOFdOQnpwWi1oMzRpSTU3Sk9KWENpaElqTlcwTG5DZkZiMTV3TFhXV2VBTjN4WDg0c0k?oc=5",
+      "source": "Business Standard",
+      "published": "Thu, 31 Dec 2026 06:05:28 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Emirates Global Aluminium’s Al Taweelah smelter returns to full output - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWRDazhfUWFXbDY0TWJ1SzE3cTlrbUhpSjlrVHI1ckJlQldKblN1ZUxBMUczWFZvWGZhLWFjMllkX0VEcGs5OXc4OFRzdUN3MU5lSHRUNzdsRnlneUFyQ0I3M2czeTNCSE1uU2tnZV9VWUJWVXZ2Y0RUdzdwT0d0TFkyMjRLaEs0SVM3SmY0clJmcDQ0OFI4a09wVTB3Zw?oc=5",
+      "source": "Mining.com",
+      "published": "Wed, 30 Dec 2026 20:06:01 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American launches relief fund after toxic spill in Chile mine - Bilyonaryo Business",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmozYVE2VlpHSC1YNWJsSkVmSmdVVEhPYm5scHVHR1hwSXFpaGMzVW01X1NlNk11QjJ3eXM2NlBITHhiOU4xWlM4NmtadVFsd0dUb1VRSE5ZcHNKZ05xUFYxOGljWmF3VE1fVkZrMnQzbUUxSFlMLTNxTDdZaklSLWdHMFhHWE9NVzZ6ZTJSTHNWLU9YWGc?oc=5",
+      "source": "Bilyonaryo Business",
+      "published": "Thu, 31 Dec 2026 03:08:36 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper Targets 12.2 MT Ore Output By FY30, Explores Chile Mine Acquisition - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFhuMk9tN042NWFTeXR6b0FnUm5pU1d5Y0NITnRGa2pSMTNnbmtXa1J4SFNUTlhESEZrdFFQUE5tRUg4ZGFQZlRPa0V6MTdoYkxHeWdBSHJPT3dxVHlaV1J6cXpUSzFvUmpwRFJVLVBUR0FfMC1qd20xQXdtVVRHUFdfb2o4ZjNGNkxvZ0VVc2pmN0VEZk5rNndQOEVnanBzTUFmOGtJOWZFVlVUcVgxV01INzZXbE9hY3h6OTB1M200bzFXWlE?oc=5",
+      "source": "BW Businessworld",
+      "published": "Thu, 31 Dec 2026 00:30:05 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Anglo American's $100m Chile spill fund: mining's hidden cost - B2B News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDNlRFFTSHRSUXhPcU1FcUUybkt4R09SdHpRUjIyR0hFTnV6dnMzNERmM0l0TG5vTEcyVldvTWJKUFBYenVMZzNsWXVSdExmS2xhVlVXbURucjA1X3g4ZmR1VmZVLVZ0UXRDOHBSdHliQkFaWXpVMXNUNG96Uk1JS3d1R1QtaUZ1RzY5czBn?oc=5",
+      "source": "B2B News",
+      "published": "Wed, 30 Dec 2026 20:42:10 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Govt-Owned Hindustan Copper Explores Copper Mine Acquisitions In Chile - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaV9xUmloVjlsckpCek12bHRPSmJHVXRBVmR2XzZnSXFZeUV2WW1pbzVYbk9CNlJDaGd2MDhhWkJZZmoydXZzbUVIRWlCcWQwdTI4SUtWWE9OOGI2WkxKNjRsWHNwRUlONFlxd2xCem1RcXotNXVhWG1ONkFvN3ZIcnpzWUpRY2R6cmRKVnU0b1pjZUcwdVlfd0JaLWh1SjROWGdPeURhdWZ1N1dQdTVlTdIBtgFBVV95cUxQSWxDRTJaa0s5UGZ4WkhZX0VyaHQ5X0MxTVNEV3h4RDhTTGtKd0V5a2Fzbm5ESVM0bE81cEZCREoxZ25HREhMM0lfWlRwbnE5MkNzT1p4S01KRERGcUdyZHNtT3FxcF9ENDI4X3RnZXlnc01PYVFiU0h2UHIyUVZsTS1CMHE2S0M3Nng4MVk1ZlJLQ2JnblR5Z1JHY09BTWZkRTFOUGRDOTVnSU13bDRieXpJVTBsdw?oc=5",
+      "source": "Free Press Journal",
+      "published": "Thu, 31 Dec 2026 09:05:06 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    },
+    {
+      "title": "Hindustan Copper's big expansion plan: Chile mines in focus, 3-fold production growth by FY30 - ET Now",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLXBDSG1rbFU5Ry1XY0R3NVJwbndrQXBqY29uYlo2Y3FIUGg5QklVZDJBZ2NDSEFUbGVoTElXcXRMRGVmRzk0WWhXZlNVWHpjalBLUHpXWXpHdG9NQmhKZTliVm9nWUt6allxcTFZeWdRS09wZEI5SG0tUk9yUVRQNGR2a2l2aUo0eDBkX1NHLVh1anRJdmR2cGxYcW1oNDNTVGhUcGM5UTlaWlpvMjJsMVh4d3g1ZjVULTJwdXhsSFJ6blQ4MFRVLWV0XzFJdlNMdnRHeWZRdXBRV2RT0gHiAUFVX3lxTE95Z21ibHdDN1c1TllYb1Rvd292aTZfNTNQY3NoY2ZzTnExYUk3cHFkcUJYMWRRSzJvV29hWllBTTQya1BMLUYtRnFHdk5lUHdBWi1KU2Myb1FSYWlLaWNQaXFYMVJLYllFQzVJTk1hM3BsbER5RVVYTDA3RUxPUktEUDFEVWlFZHFQb3VncUdVLWhZZUwyRkdLLUJzSU5xR3dJMUJOanRCWXZHSFdhLVFIVGxUZ05QMzZ0VVdIbWdic1gzOVZCbVNxYW0zUGNoaTJTQnhkN2pkcmtJRDBuNU15VFE?oc=5",
+      "source": "ET Now",
+      "published": "Thu, 31 Dec 2026 08:42:12 GMT",
+      "topic": "Chile copper mining",
+      "collector": "google_news",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+    }
+  ]
+}
