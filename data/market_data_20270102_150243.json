@@ -1,0 +1,152 @@
+{
+  "collector": "market_data",
+  "status": "success",
+  "generated_at_utc": "2027-01-02T15:02:43.837519+00:00",
+  "duration_days": 10,
+  "instruments": {
+    "lundin": {
+      "name": "Lundin Mining",
+      "symbol": "LUMI.ST",
+      "currency": "SEK",
+      "trading_day_count": 6,
+      "first_trading_date": "2026-12-21",
+      "last_trading_date": "2026-12-30",
+      "first_close": 188.449997,
+      "latest_close": 189.350006,
+      "period_change": 0.900009,
+      "period_change_pct": 0.4776,
+      "highest_close": 190.5,
+      "lowest_close": 187.550003,
+      "average_close": 188.991669,
+      "volatility_pct": 1.0027,
+      "daily_prices": [
+        {
+          "date": "2026-12-21",
+          "open": 190.5,
+          "high": 192.149994,
+          "low": 186.800003,
+          "close": 188.449997,
+          "adjusted_close": 188.449997,
+          "volume": 970034.0
+        },
+        {
+          "date": "2026-12-22",
+          "open": 188.449997,
+          "high": 191.800003,
+          "low": 186.600006,
+          "close": 189.100006,
+          "adjusted_close": 189.100006,
+          "volume": 1099494.0
+        },
+        {
+          "date": "2026-12-23",
+          "open": 189.800003,
+          "high": 192.0,
+          "low": 188.449997,
+          "close": 189.0,
+          "adjusted_close": 189.0,
+          "volume": 804766.0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 189.0,
+          "high": 191.300003,
+          "low": 188.399994,
+          "close": 190.5,
+          "adjusted_close": 190.5,
+          "volume": 550362.0
+        },
+        {
+          "date": "2026-12-29",
+          "open": 191.399994,
+          "high": 192.600006,
+          "low": 187.199997,
+          "close": 187.550003,
+          "adjusted_close": 187.550003,
+          "volume": 937641.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 188.0,
+          "high": 191.550003,
+          "low": 188.0,
+          "close": 189.350006,
+          "adjusted_close": 189.350006,
+          "volume": 697612.0
+        }
+      ]
+    },
+    "copper": {
+      "name": "Copper Futures",
+      "symbol": "HG=F",
+      "currency": "USD",
+      "trading_day_count": 6,
+      "first_trading_date": "2026-12-21",
+      "last_trading_date": "2026-12-30",
+      "first_close": 5.416,
+      "latest_close": 5.4325,
+      "period_change": 0.0165,
+      "period_change_pct": 0.3047,
+      "highest_close": 5.4325,
+      "lowest_close": 5.378,
+      "average_close": 5.4035,
+      "volatility_pct": 0.6376,
+      "daily_prices": [
+        {
+          "date": "2026-12-21",
+          "open": 5.45,
+          "high": 5.45,
+          "low": 5.4075,
+          "close": 5.416,
+          "adjusted_close": 5.416,
+          "volume": 412.0
+        },
+        {
+          "date": "2026-12-22",
+          "open": 5.4325,
+          "high": 5.4325,
+          "low": 5.361,
+          "close": 5.3885,
+          "adjusted_close": 5.3885,
+          "volume": 574.0
+        },
+        {
+          "date": "2026-12-23",
+          "open": 5.3745,
+          "high": 5.413,
+          "low": 5.3675,
+          "close": 5.411,
+          "adjusted_close": 5.411,
+          "volume": 549.0
+        },
+        {
+          "date": "2026-12-28",
+          "open": 5.393,
+          "high": 5.4235,
+          "low": 5.393,
+          "close": 5.395,
+          "adjusted_close": 5.395,
+          "volume": 290.0
+        },
+        {
+          "date": "2026-12-29",
+          "open": 5.378,
+          "high": 5.378,
+          "low": 5.378,
+          "close": 5.378,
+          "adjusted_close": 5.378,
+          "volume": 1483.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5.3875,
+          "high": 5.5105,
+          "low": 5.3875,
+          "close": 5.4325,
+          "adjusted_close": 5.4325,
+          "volume": 3995.0
+        }
+      ]
+    }
+  }
+}
